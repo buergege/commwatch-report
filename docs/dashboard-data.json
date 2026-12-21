@@ -1,0 +1,3604 @@
+{
+  "generatedAt": "2026-12-21T15:31:21.820919+08:00",
+  "windowDays": 62,
+  "windowStart": "2026-10-20T15:31:21.820919+08:00",
+  "count": 112,
+  "sources": 26,
+  "vendors": [
+    "OPPO",
+    "iQOO",
+    "realme",
+    "vivo",
+    "一加",
+    "三星",
+    "中兴",
+    "中国移动",
+    "华为",
+    "小米",
+    "爱立信",
+    "联发科",
+    "联想",
+    "英特尔",
+    "苹果",
+    "荣耀",
+    "谷歌",
+    "高通",
+    "魅族"
+  ],
+  "domains": [
+    "LBS / 定位 / UWB",
+    "NFC / 近场",
+    "Wi-Fi / WLAN",
+    "卫星通信",
+    "星闪 / NearLink",
+    "蓝牙 / BLE",
+    "蜂窝 / 5G / 6G",
+    "通信共享 / 多设备协同"
+  ],
+  "marketWatchlist": {
+    "market": "中国大陆智能手机",
+    "period": "2026-Q3",
+    "source": "IDC Quarterly Mobile Phone Tracker（初步数据，2026-10-13）",
+    "sourceUrl": "https://www.idc.com/resource-center/press-releases/china-smartphone-shipments-q3-2026",
+    "secondarySource": "IDC China Smartphone Market Q2 2026（补充观察品牌）",
+    "secondarySourceUrl": "https://www.idc.com/resource-center/blog/china-smartphone-market-decline-q2-2026",
+    "methodNote": "IDC 最新公开 Q3 表列出前六品牌，其余 3.5% 合并为 Others。第 7–15 项是持续监测名单，并非 Q3 官方独立排名；OnePlus/realme、iQOO、Redmi 按母品牌合并统计。",
+    "brands": [
+      {
+        "name": "华为",
+        "rank": 1,
+        "share": 21.1,
+        "status": "IDC Q3 TOP 6",
+        "group": "华为"
+      },
+      {
+        "name": "苹果",
+        "rank": 2,
+        "share": 17.8,
+        "status": "IDC Q3 TOP 6",
+        "group": "Apple"
+      },
+      {
+        "name": "OPPO",
+        "rank": 3,
+        "share": 15.5,
+        "status": "IDC Q3 TOP 6",
+        "group": "OPPO"
+      },
+      {
+        "name": "vivo",
+        "rank": 4,
+        "share": 15.3,
+        "status": "IDC Q3 TOP 6",
+        "group": "vivo"
+      },
+      {
+        "name": "小米",
+        "rank": 5,
+        "share": 13.8,
+        "status": "IDC Q3 TOP 6",
+        "group": "小米"
+      },
+      {
+        "name": "荣耀",
+        "rank": 6,
+        "share": 13.0,
+        "status": "IDC Q3 TOP 6",
+        "group": "荣耀"
+      },
+      {
+        "name": "WIKO",
+        "rank": null,
+        "share": null,
+        "status": "补充观察",
+        "rankNote": "IDC Q2 曾列第 7；Q3 并入 Others",
+        "group": "WIKO"
+      },
+      {
+        "name": "联想",
+        "rank": null,
+        "share": null,
+        "status": "补充观察",
+        "rankNote": "IDC Q2 曾列第 8；Q3 并入 Others",
+        "group": "联想"
+      },
+      {
+        "name": "中兴",
+        "rank": null,
+        "share": null,
+        "status": "补充观察",
+        "rankNote": "IDC Q2 曾列第 9；Q3 并入 Others",
+        "group": "中兴"
+      },
+      {
+        "name": "三星",
+        "rank": null,
+        "share": null,
+        "status": "补充观察",
+        "rankNote": "IDC Q2 曾列第 10；Q3 并入 Others",
+        "group": "Samsung"
+      },
+      {
+        "name": "魅族",
+        "rank": null,
+        "share": null,
+        "status": "补充观察",
+        "rankNote": "未在 IDC Q3 TOP 6 单列",
+        "group": "魅族"
+      },
+      {
+        "name": "一加",
+        "rank": null,
+        "share": null,
+        "status": "子品牌监测",
+        "rankNote": "IDC 按 OPPO 合并统计",
+        "group": "OPPO"
+      },
+      {
+        "name": "realme",
+        "rank": null,
+        "share": null,
+        "status": "子品牌监测",
+        "rankNote": "IDC 按 OPPO 合并统计",
+        "group": "OPPO"
+      },
+      {
+        "name": "iQOO",
+        "rank": null,
+        "share": null,
+        "status": "子品牌监测",
+        "rankNote": "IDC 按 vivo 合并统计",
+        "group": "vivo"
+      },
+      {
+        "name": "Redmi",
+        "rank": null,
+        "share": null,
+        "status": "子品牌监测",
+        "rankNote": "IDC 按小米合并统计",
+        "group": "小米"
+      }
+    ]
+  },
+  "entries": [
+    {
+      "id": "7168040ed63d66",
+      "title": "限时 0 元开卡：武汉通互联互通版交通卡陆续上线小米等安卓手机",
+      "url": "https://www.ithome.com/1/045/049.htm",
+      "summary": "IT之家 12 月 21 日消息，武汉城市一卡通支付有限公司近日宣布， 该公司将陆续在各品牌安卓、鸿蒙终端发行交通联合标准的武汉通虚拟卡 ，原地标版武汉通虚拟卡同步停发。 据介绍，交通联合版武汉通支持在武汉公交、地铁、轮渡使用，可享受本地卡刷卡优惠，并支持在全国 336 个地级及以上城市和香港、澳门特别行政区使用，但不支持商超小额消费。 IT之家实测发现， 该卡已经可以在小米手机的钱包应用中开通 ，限时免开卡费，首次最低充值 30 元。华为手机暂未在钱包 App、支付宝 Ap…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T15:13:08+08:00",
+      "observedAt": "2026-12-21T15:27:06.888145+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "华为",
+        "小米"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "sharing",
+        "nfc"
+      ],
+      "event": "标准/规范",
+      "score": 43,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "b83b0c28f36e3722faf3249e3e7b51887d86fb5b1af884181c9ee973e4c4d028"
+    },
+    {
+      "id": "e5f28779235fb9",
+      "title": "荣耀推出 Play 11m 手机：骁龙 4 Gen 4 + 6G + 128G 售 2199 元",
+      "url": "https://www.ithome.com/1/044/926.htm",
+      "summary": "IT之家 12 月 21 日消息，荣耀现已在官网上架 Play 11m 手机（ 点此访问 ），该机采用高通骁龙 4 Gen 4 处理器，匹配 7500mAh 电池， 定价为 2199 元 。 该机整体厚度 8.29mm，重量 205g，提供水悠蓝、墨岩黑、浮光金三种配色可选，其正面配备一块 6.61 英寸 1604×720 分辨率 120Hz IPS LCD 面板（峰值亮度约 1010 尼特），匹配 5Mp 自拍摄像头和 13Mp 后置摄像头。 该机搭载高通骁龙 4 Gen …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T11:01:27+08:00",
+      "observedAt": "2026-12-21T11:27:06.849196+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "荣耀",
+        "高通"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "发布/首发",
+      "score": 66,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "58293c783daadafca3908d133f49e8bd6bdc3c56fdfd116d3d9117e23a08440a"
+    },
+    {
+      "id": "9254edccc4bfe8",
+      "title": "我国成功发射卫星互联网低轨 32 组卫星",
+      "url": "https://www.ithome.com/1/044/905.htm",
+      "summary": "IT之家 12 月 21 日消息，据央视新闻报道，今日 8 时 46 分，我国在海南商业航天发射场使用长征八号甲运载火箭，成功将卫星互联网低轨 32 组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。 延伸阅读 本次发射的卫星属于中国星网主导的 GW 星座（卫星互联网低轨星座）。该星座整体规划部署 12992 颗卫星，分为 GW-A59 与 GW-A2 两个子星座：前者计划部署 6080 颗，主要分布在 500 公里以下轨道；后者计划部署 6912 颗，轨道高度约 …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T10:37:45+08:00",
+      "observedAt": "2026-12-21T11:27:06.849196+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "卫星通信"
+      ],
+      "domainIds": [
+        "satellite"
+      ],
+      "event": "",
+      "score": 36,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "5de3aa29ccfd57581dc876d6c12ef8461abf855c35ffae5e6dba838c760d056e"
+    },
+    {
+      "id": "62709ab1759676",
+      "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机预售：43 小时续航、主打“空气感佩戴”，349 元",
+      "url": "https://www.ithome.com/1/044/878.htm",
+      "summary": "IT之家 12 月 21 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东开启预售，该耳机主打“空气感佩戴”，提供 43 小时续航，首发价 349 元。 京东 荣耀 HONOR Life FlyClip 3 耳夹蓝牙耳机 349 元 直达链接 该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑、耐刮且不易沾染指纹特性。 该耳机通过了 Hi-Res …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T09:09:18+08:00",
+      "observedAt": "2026-12-21T09:27:05.813950+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "荣耀"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "发布/首发",
+      "score": 62,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "9f343c737b357e9004d6ded3358b0d00ebe30053db2da6477803442c78e5d40a"
+    },
+    {
+      "id": "5b5bb78d97c8e7",
+      "title": "极米官宣 MakeZen 激光雕刻机 CES 2027 亮相：内置投影预览定位功能、支持全区域自动对焦",
+      "url": "https://www.ithome.com/1/044/862.htm",
+      "summary": "IT之家 12 月 21 日消息，极米（XGIMI）宣布进军激光雕刻设备市场，现已官宣一款 MakeZen 双激光雕刻机，该产品将于 CES 2027 首次亮相。其配备 60W MOPA 激光器和 60W 二极管激光器，并创新性地内置投影系统，可以在正式雕刻前将设计图案直接投射到加工材料表面，帮助用户更直观地完成定位。 极米表示，公司发现部分用户一直在利用旗下投影仪辅助激光雕刻或切割作业，通过投影图像确定加工位置，再用铅笔沿着图案描绘轮廓。这一使用场景启发了极米将自身在光学领…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T08:04:16+08:00",
+      "observedAt": "2026-12-21T08:30:00.511328+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "bc653f74bdfcf7d4a743bf950c68f031faf7e6a5de673aa47c651f244804a798"
+    },
+    {
+      "id": "7da9ed36f485a0",
+      "title": "三星两款新 Galaxy Watch 曝光，有望首次支持 5G 网络",
+      "url": "https://www.ithome.com/1/044/855.htm",
+      "summary": "IT之家 12 月 21 日消息，今年对三星而言并不轻松，2027 年面临的挑战可能更加严峻。不过，三星似乎并未放缓新品研发的步伐。此前有报道称，三星可能会在明年暂停推出新款 Galaxy Watch 智能手表。然而，最新的供应链信息显示，该公司已经在研发多款新品。 IT之家注意到，SammyGuru 发现了一款尚未发布的 Galaxy Watch 测试样机，型号为 SM-L616U。这批样机专门用于研发工作，表明三星可能已经制造出可供测试的实体原型机。值得注意的是，型号末尾…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T07:30:47+08:00",
+      "observedAt": "2026-12-21T07:48:45.894655+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "三星"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "cellular"
+      ],
+      "event": "发布/首发",
+      "score": 63,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "781b61e9bc2e36d4497e2a3a1012c6b42c9009736ec7d211f6422dad5355c42d"
+    },
+    {
+      "id": "f65bfe4f464569",
+      "title": "三星两款新耳机通过蓝牙认证：头戴式 Galaxy Studio 和耳挂式 Galaxy Buds Active 即将登场",
+      "url": "https://www.ithome.com/1/044/852.htm",
+      "summary": "IT之家 12 月 21 日消息，三星正准备推出 Galaxy Studio 和 Galaxy Buds Active 两款耳机。尽管三星尚未公布任何相关信息，但这两款新品均已通过蓝牙技术联盟（Bluetooth SIG）认证，距离正式发布又近了一步。 IT之家注意到，认证信息显示，三星 Galaxy Studio 的型号为 SM-U700，Galaxy Buds Active 的型号为 SM-R545。认证页面并未披露两款产品的具体规格和功能，不过此前有消息称，Galaxy…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T07:24:27+08:00",
+      "observedAt": "2026-12-21T07:48:45.894655+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "三星"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "发布/首发",
+      "score": 65,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "ecb42db537a941dbe0e489cf1a0522acdc315c396b078e9f4be41906199132a1"
+    },
+    {
+      "id": "2691c39c6190b4",
+      "title": "Samsung Galaxy Studio and Galaxy Buds Active get a step closer to launch as they get Bluetooth certified",
+      "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
+      "summary": "Samsung is preparing to launch the Galaxy Studio and Galaxy Buds Active. The South Korean brand hasn't divulged anything about them yet, but both have received Bluetooth SIG certification, moving them a step closer to launch. The Samsung Ga…",
+      "source": "GSMArena",
+      "sourceWeight": 1.0,
+      "published": "2026-12-21T03:21:02+08:00",
+      "observedAt": "2026-12-21T03:48:45.844324+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "三星"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "发布/首发",
+      "score": 61,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "6fd3701b4cd089288eda0bd6fb08d52fc59d3092eff21e8a727e0cfd4a9671e9"
+    },
+    {
+      "id": "20c74039f12b27",
+      "title": "Auracast explained: How to broadcast Bluetooth audio from your Android phone",
+      "url": "https://www.androidauthority.com/how-to-use-auracast-features-compatible-android-devices-3743534",
+      "summary": "From use-cases and compatible devices to supported locations, here's everything you need to know about Auracast.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-20T19:00:19+08:00",
+      "observedAt": "2026-12-20T19:48:45.752957+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 49,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "84a32384ea5ccc2dc6a527d35a3e908b3db4ea597528bc8e30980cb6f95f94c7"
+    },
+    {
+      "id": "7a084914e53b70",
+      "title": "让生产线上的机械臂和机器人摆脱有线连接，6G 工业场景技术试验在湖北武汉启动",
+      "url": "https://www.ithome.com/1/044/806.htm",
+      "summary": "IT之家 12 月 20 日消息，据央视新闻报道，近日，按照工业和信息化部 6G 创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动 6G 工业场景技术试验，探索新一代通信网在工业领域的应用方向。 这次技术试验由中国移动依托武汉 TCL 空调工厂开展，试验在不改变工厂现有生产网络和生产运行体系的前提下，围绕工业控制、智能物流、数字孪生等方向开展相关技术验证和应用场景研究，为 6G 技术在真实行业环境中的研究探索提供实践条件。 技术人员在车间里调…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-20T18:57:00+08:00",
+      "observedAt": "2026-12-20T19:48:45.752957+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "中国移动"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "cellular",
+        "sharing"
+      ],
+      "event": "测试/商用",
+      "score": 59,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "bf41d23871721066937800195df233c5dead096d9a1dabf6a0cd252c9a370369"
+    },
+    {
+      "id": "ae1b25b2705f73",
+      "title": "OPPO 推出 Reno 17 F 5G 手机：5000 万像素潜望长焦、 7000mAh 电池",
+      "url": "https://www.ithome.com/1/044/733.htm",
+      "summary": "IT之家 12 月 20 日消息，OPPO 现已在印尼市场推出 Reno 17 F 5G 手机，新机拥有 5000 万像素三摄、7000mAh 电池，支持 80W 快充和 IP69K 级防尘防水， 售价暂未公布 。 据IT之家了解，这款手机的尺寸为 157.64 × 75.27 × 8.47mm，重量为 208g。官方暂未公布屏幕规格和处理器型号。 同时，该手机采用后置三摄设计，由 5000 万像素主摄、5000 万像素潜望式长焦摄像头和 800 万像素超广角摄像头组成，前置…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-20T15:49:26+08:00",
+      "observedAt": "2026-12-20T16:48:45.747616+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "OPPO"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "发布/首发",
+      "score": 61,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "5eeef90c5b8b3a2cfd77a00293834ab55ef2e32e0ed9ebeb06e0466af2ee8be3"
+    },
+    {
+      "id": "e662cb121ebb1f",
+      "title": "《国家数据基础设施建设行动计划》征求意见，突破向量数据库、时序数据库、长记忆存储、异构计算协同",
+      "url": "https://www.ithome.com/1/044/726.htm",
+      "summary": "IT之家 12 月 20 日消息，据国家数据局官网公告，国家数据局综合司 12 月 20 日起在中国内地就《国家数据基础设施建设行动计划（公开征求意见稿）》向社会公开征求意见，意见反馈截止时间为 12 月 26 日。 征求意见稿提出，“十五五”时期数据基础设施建设分两阶段安排：三年夯基，到 2028 年深入开展试点试验，完善技术标准体系，率先实现重点行业领域覆盖；两年提质， 到 2030 年推动数据基础设施实现更广覆盖和按需互 联，初步形成功能完备、场景丰富、生态繁荣、价值驱…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-20T15:18:59+08:00",
+      "observedAt": "2026-12-20T15:48:46.095469+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "测试/商用",
+      "score": 47,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "d7201acaf7b53f751b80a5d451950109ba008be3096268f0ae6fa28854547a4f"
+    },
+    {
+      "id": "d7ee6f27f1261e",
+      "title": "连续一个月 GPS 小数点后 14 位丝毫不差：员工虚拟定位打卡被辞退，法院判公司不构成违法解除劳动合同",
+      "url": "https://www.ithome.com/1/044/678.htm",
+      "summary": "IT之家 12 月 20 日消息，不少公司推出打卡考核制度以考察员工到岗情况。然而，有的员工人未到岗，定位却先“到”，企图通过打卡作弊来蒙混过关。 12 月 18 日，深圳中院便公布了一起因打卡作弊行为产生的劳动合同纠纷最终判决结果。某员工在连续一个多月的移动打卡记录中， GPS 经纬度数据小数点后 14 位完全一致 ，未发生任何变化，公司发现后认定该员工存在打卡作弊情况，将其辞退。 法院认定公司不构成违法解除劳动合同 。 参考案例详情，2014 年 7 月，程某入职 A 公…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-20T10:14:53+08:00",
+      "observedAt": "2026-12-20T10:48:45.697705+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "f90fc7ef2856aaaa81ea355b56c18ae0824e68b45e8c718b23acba566703edce"
+    },
+    {
+      "id": "b4e0d7b0f8c548",
+      "title": "魅族 5G 新设备入网：万志强确认为魅族小方块，Powered by FlymeAIOS",
+      "url": "https://www.ithome.com/1/044/641.htm",
+      "summary": "IT之家 12 月 20 日消息，魅族新设备近日完成入网， 相关页面显示其支持 5G 。前星纪魅族中国区 CMO 万志强回应称， 新机为魅族小方块，5G Powered by FlymeAIOS，快量产了 。 参考IT之家此前报道， 在 9 月 2 日的腾讯 WorkBuddy 生态发布会上，魅族 AI 小方块概念机亮相 。据介绍，魅族 AI 小方块概念机搭载基于原生 AI 的 Flyme AIOS，通过深度融合智能交互与 WorkBuddy 云端 AI 工作台核心能力，带来…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-20T07:21:46+08:00",
+      "observedAt": "2026-12-20T07:48:45.645570+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "魅族"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "cellular",
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 59,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "071600bdd39326ab1cc3cc2e7b71809f24d4cee2cdfef0a90672633d7e2b6f2f"
+    },
+    {
+      "id": "562e4d7344578c",
+      "title": "DeepSeek 更新自研分布式文件系统 3FS，首次公开系统论文",
+      "url": "https://www.ithome.com/1/044/502.htm",
+      "summary": "IT之家 12 月 19 日消息，深度求索（DeepSeek）昨日（12 月 18 日）更新自研开源分布式文件系统 3FS（Fire-Flyer File System，2025 年 2 月首次开源）， 并将 GitHub 默认分支迁移至 vnext。 此次更新面向数据清洗、训练和在线推理等环节，同时发布了一份 15 页的系统论文，披露了其大模型训练和推理背后的存储基础设施规模。 根据最新披露的系统论文，DeepSeek 日均服务超过 100 万亿 Token。多套 3FS …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-19T14:49:39+08:00",
+      "observedAt": "2026-12-19T15:48:45.851719+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 51,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "587cddc28a39955836f258fdb571ed2b7a8d5bf5bbcb647760cb7f68a4963b4b"
+    },
+    {
+      "id": "a3eaae84ad41ce",
+      "title": "空中 Wi-Fi 免费用：国产大飞机新开沪澳航线，全球首架空地互联版 C919 执飞首航",
+      "url": "https://www.ithome.com/1/044/488.htm",
+      "summary": "IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，中国东航新开国产大飞机 C919“上海浦东 — 澳门”定期航线。首航航班 MU2007 由全球首架空地互联版 C919 客机执飞，这也标志着 C919 飞向澳门的第一条定期客运航线正式开通，国产大飞机 C919 实现港澳航点全覆盖。 根据计划，未来每天都将有 1 架 C919 客机执飞沪澳航线，去程航班计划于 12:50 从上海浦东国际机场起飞，15:30 抵达澳门；回程航班 16:30 从澳门起飞，18:…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-19T13:42:21+08:00",
+      "observedAt": "2026-12-19T13:48:45.673008+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "wifi"
+      ],
+      "event": "",
+      "score": 36,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "8917553e35878d8006b8644824aee16e27078aa8acefca142035e6e60c5f14ca"
+    },
+    {
+      "id": "f0435058923691",
+      "title": "联想异能者 Mini 800 5G 小平板上架：8.8 英寸 165Hz、天玑 8300",
+      "url": "https://www.ithome.com/1/044/313.htm",
+      "summary": "IT之家 12 月 18 日消息，联想异能者 Mini 800 平板现已上架电商平台并开始预约，页面显示将于 12 月 23 日 0:00 开抢， 售价暂未公布 。 据介绍，这款新品搭载 天玑 8300 处理器，搭载 LPDDR5 内存与 UFS 4.0 存储（参数页显示为 12GB+256GB， 此前预热最高可选 12GB+512GB ）；支持 5G 插卡通话，支持全网通双卡；搭载一块 8.8 英寸 3K 屏幕（分辨率 1880×3008），刷新率最高 165Hz（默认 1…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-18T21:02:03+08:00",
+      "observedAt": "2026-12-18T21:48:45.524474+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "联想",
+        "联发科"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "cellular",
+        "sharing"
+      ],
+      "event": "",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "平板"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "7122f9dfd2c9cff3018ccaa99441f0541941fa600c1f1453c5b869495b9da9c8"
+    },
+    {
+      "id": "252cc2dec89b65",
+      "title": "TP-LINK 推出 BE6400 Wi-Fi 7 面板/吸顶 AP：PoE/DC 供电带 2.5G 网口，单只 799/899 元起",
+      "url": "https://www.ithome.com/1/044/251.htm",
+      "summary": "IT之家 12 月 18 日消息，TP-LINK 本周推出了两款 Wi-Fi 7 企业级无线接入点新品，分别为吸顶式 TL-7AP6420HC-PoE / DC 与面板式 TL-7AP6420HI-PoE，单只售价 899 元与 799 元。 两款产品均归属 BE6400 规格，5GHz 频段支持 802.11be 技术，2.4G/5G 双频六流并发，整机无线速率 6338Mbps。 面板式 TL-7AP6420HI-PoE 采用国标 86 型壳体，尺寸 86×86×55mm…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-18T18:22:07+08:00",
+      "observedAt": "2026-12-18T18:48:45.536183+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "e5f6f315a9440578ae35723cb1f843fda0f8a6f3d7eb7b33ebe534c5d6afc08b"
+    },
+    {
+      "id": "40802d932e8bc8",
+      "title": "AAWireless Nexus and Nano hands-on: Wireless Android Auto has never been this tiny (or easy)",
+      "url": "https://www.androidauthority.com/aawireless-nexus-nano-hands-on-3747958",
+      "summary": "AAWireless' two newest dongles shrink the form factor, add Wi-Fi 6, and make cutting the cord in your car a no-brainer.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-18T18:00:39+08:00",
+      "observedAt": "2026-12-21T08:30:00.511328+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "Wi-Fi / WLAN",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "wifi",
+        "sharing"
+      ],
+      "event": "",
+      "score": 46,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "de4b5b638c5d74034649c95c57112fd6669a05d0394cb98f49c77dd169d4eae1"
+    },
+    {
+      "id": "ab1719243044e1",
+      "title": "消息称 iQOO 阔直板将定位旗舰，评估 18:9 微阔比例、7 英寸 2K 大屏",
+      "url": "https://www.ithome.com/1/044/168.htm",
+      "summary": "IT之家 12 月 18 日消息，博主 @数码闲聊站 今日曝光 iQOO 阔直板早期评估方案，新机采用 18:9 微阔比例、7 英寸大屏、2K 超高刷、Lipo 极窄四等边、旗舰定位。 结合博主此前爆料， 小米、vivo、OPPO、荣耀 等厂商都在规划阔直板手机。安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢。目前立项阶段有影像阔直板手机、中端阔直板手机、性能阔直板手机等。 此外， 京东方 / 华星 / 天马 / 维信诺 等面板厂商都在积极送…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-18T16:53:17+08:00",
+      "observedAt": "2026-12-18T17:48:45.484280+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "荣耀",
+        "小米",
+        "OPPO",
+        "vivo",
+        "iQOO"
+      ],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 66,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "469b25c03418d127396b0cf5f818ce1d3dcd491bc90f95bb6f48a1cfd7d51592"
+    },
+    {
+      "id": "2661f14835b6e6",
+      "title": "不再依赖手机投屏：深开鸿与绿源发布基于开源鸿蒙的 LuyuanOS，导航、音乐、语音交互等全部由车机原生运行",
+      "url": "https://www.ithome.com/1/044/146.htm",
+      "summary": "IT之家 12 月 18 日消息，深开鸿与绿源今日发布了基于开源鸿蒙联合打造的车机操作系统 LuyuanOS，随绿源高性能电摩 G 系列正式发布，搭载行业首个基于开源鸿蒙的原生车载智能体。 深开鸿 CEO 王成录表示， LuyuanOS 是原生独立车机 ，不是把应用装进车，而是让操作系统从底层长在整车上，为两轮车的算力、续航、场景与安全从底层重新设计，聚焦轻量、智能、安全、健康、可信。 IT之家获悉， LuyuanOS 的导航、音乐、语音交互等服务全部由车机原生运行，不再依赖…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-18T16:11:56+08:00",
+      "observedAt": "2026-12-18T16:48:45.496643+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "华为"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同",
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "sharing",
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 67,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "2798ecf45387f3e12dcfc77138f121ff35030a930530325676323b1c6c1f7fbb"
+    },
+    {
+      "id": "d8be9430649ff7",
+      "title": "Bose 宣布国行召回部分 S1 Pro / Pro+ 便携式蓝牙扬声器系统电池组",
+      "url": "https://www.ithome.com/1/043/982.htm",
+      "summary": "IT之家 12 月 18 日消息，Bose（博士）今日宣布在国行范围内 针对 S1 Pro / Pro+ 便携式蓝牙扬声器系统的部分锂离子电池组进行主动召回 。这项召回此前 已于 11 月初在海外宣布 。 ▲ S1 Pro Bose 表示， 受影响的电池组可能出现过热情况 ，从而带来潜在的火灾隐患。用户应立即停止使用该电池组，如果其已安装在扬声器中则应取出。由于 S1 Pro / Pro+ 便携式蓝牙扬声器系统支持有线供电，因此即使未安装电池组仍能使用。 ▲ S1 Pro+ …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-18T13:17:11+08:00",
+      "observedAt": "2026-12-18T13:48:45.510483+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 36,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "1d5fcf5c12aa2f1da7041d6ff1105530b3a32af126ff9a524a41a2754fb0efa5"
+    },
+    {
+      "id": "a49092b63ff669",
+      "title": "小米蓝牙音箱 Pro 新增摩卡红配色：红色机身 + 香槟金镶边，到手 599 元",
+      "url": "https://www.ithome.com/1/043/878.htm",
+      "summary": "IT之家 12 月 18 日消息，@小米智能生态 官微宣布，小米蓝牙音箱新增“摩卡红”配色。其采用精致红色机身，香槟金镶边，强调复古高级质感。此外，其拥有 50W 功率、3D 幻彩灯光、哈曼调音加持，到手价 599 元。 京东 小米蓝牙音箱 Pro 摩卡红 599 元 直达链接 IT之家汇总该音箱主要配置信息如下： 该音箱提供 50W 功率，内置 15W 高音单元和 35W 低音单元，同时拥有哈曼卡顿专业调音。音箱内置 5200mAh 电池，可提供至高 26 小时的续航。 该…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-18T10:31:50+08:00",
+      "observedAt": "2026-12-18T10:48:45.468531+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "小米"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "sharing"
+      ],
+      "event": "合作/生态",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "b5f3d7ca83a9d9a1b8b64bb5bc97aec7a7867e8b21fa9540ae1bd1118bb7874f"
+    },
+    {
+      "id": "f2e1abf7588ff2",
+      "title": "Spotify 新功能：用户导入的本地音频能跨设备在线播放了",
+      "url": "https://www.ithome.com/1/043/839.htm",
+      "summary": "IT之家 12 月 18 日消息，当地时间 17 日，Spotify 宣布推出新功能，用户可以导入个人音频并跨设备在线播放。用户可以上传自己与朋友一起创作的歌曲、想要保存的语音备忘录，以及日后可能需要重听的课堂录音笔记等。 此前，Spotify 虽然支持导入本地文件，但只限于设备本地，无法跨端播放。Spotify 介绍，新功能简化了音频导入流程，用户只需将音频添加到“你的音乐库”，就能在手机、笔记本电脑、电视等设备上在线播放，还能分享给好友。 凭借此次更新，Spotify 开…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-18T09:49:06+08:00",
+      "observedAt": "2026-12-18T10:48:45.468531+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 55,
+      "insight": "",
+      "products": [
+        "手机",
+        "笔记本"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "6783010906e345197b0ba6d44c1c62547658a776a492a44cd5e5fe4f725664c0"
+    },
+    {
+      "id": "3e0d40902a7e8a",
+      "title": "First 6G RAN study approved June 14, 2026",
+      "url": "https://www.3gpp.org/news-events/3gpp-news/6g-38914",
+      "summary": "",
+      "source": "3GPP",
+      "sourceWeight": 1.45,
+      "published": null,
+      "observedAt": "2026-12-18T01:48:46.381136+08:00",
+      "dateUnknown": true,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "标准/规范",
+      "score": 42,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "c21487469afe96a4c4c6ea31bc603ccfdaf265c7fd2008c302bc8bc4c40aefb0"
+    },
+    {
+      "id": "9337886fce5fee",
+      "title": "Review: Motorola MA2 updates the ‘go-to’ wireless Android Auto adapter, but is it enough?",
+      "url": "https://9to5google.com/2026/12/17/motorola-ma2-review-wireless-android-auto-adapter",
+      "summary": "The concept of a wireless Android Auto adapter is pretty set in stone at this point, with plenty of options available in various form factors and price ranges. For the first couple of years, though, Motorola MA1 was the “go-to” because it w…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-17T22:00:00+08:00",
+      "observedAt": "2026-12-21T08:30:00.511328+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "联想",
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 42,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "d046d6dbd16342a838848b377d96e91046726dbb707f5d4ec4f1167bb1e6f1c8"
+    },
+    {
+      "id": "2b8a8aa8823aab",
+      "title": "研华发布国产化工业 ITX 主板 AIMB-H21，搭载海光 C86-4G 3400 系列处理器",
+      "url": "https://www.ithome.com/1/043/719.htm",
+      "summary": "IT之家 12 月 17 日消息，研华 (Advantech) 本月 11 日发布了搭载海光 C86-4G 3400 系列处理器的国产化工业 Mini-ITX 主板 AIMB-H21。 IT之家了解到， AIMB-H21 拥有 2 种处理器配置 ：8 核 3.6GHz 75W 的 3450E、4 核 3.3GHz 35W 的 3430E，分别面向需求性能或能效的应用场景。 该主板配备 2 条 DDR5-5600 SO-DIMM 内存插槽；提供 PCIe Gen4 ×16 插槽…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T19:40:38+08:00",
+      "observedAt": "2026-12-17T19:48:46.373088+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "cellular",
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 54,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "6e94b662213a75e5dbd70a569e6e4f0c558f0bda667022e4550a1ff8ba0d391a"
+    },
+    {
+      "id": "f4c99a05b7c202",
+      "title": "威刚 CES 2027 将展示 KV Cache 卸载方案：让 GPU 显存、DRAM 与 SSD 协同调度，AI 部署成本砍半",
+      "url": "https://www.ithome.com/1/043/676.htm",
+      "summary": "IT之家 12 月 17 日消息，威刚科技宣布将参加 CES 2027 国际消费电子展，并公布多项 AI 及存储领域的展示计划。 首先，威刚旗下 TRUSTA 将展出升级版 AI Scaler Toolkit 技术，通过 GPU 显存、DRAM 与 SSD 协同调度，以及 KV Cache 卸载技术，缓解本地部署大语言模型时面临的显存容量限制。威刚表示，相关方案在特定 AI 推理及微调场景下，可帮助企业降低超过 50% 的 AI 部署成本。 据威刚官方公布的信息，本届 CES…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T19:01:55+08:00",
+      "observedAt": "2026-12-17T19:48:46.373088+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "升级/OTA",
+      "score": 48,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "24e4cc3ad2db34ff436fd2da61bd2a189e46758a46638ec69176121342ae58ab"
+    },
+    {
+      "id": "e9e400a6ac51f4",
+      "title": "The best wireless Android Auto adapters for every car (and every budget)",
+      "url": "https://www.androidauthority.com/best-wireless-android-auto-adapters-3746532",
+      "summary": "Cut the cord without buying a new car.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-17T19:00:50+08:00",
+      "observedAt": "2026-12-17T19:48:46.373088+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 44,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "f53e7a4b48f34455499a0ca2c088f1836a1cd62d39074c607ed6fbf8a702f2ad"
+    },
+    {
+      "id": "6b5e3faabb772c",
+      "title": "韩国互联网巨头 NAVER 发布 AI 智能体“Bird”，定位日常生活助手",
+      "url": "https://www.ithome.com/1/043/645.htm",
+      "summary": "IT之家 12 月 17 日消息，韩国互联网巨头 NAVER 昨日宣布推出 AI 智能体服务“Bird”。该产品主打日常生活助手，能够替代用户执行各类任务。 据介绍， Bird 将以 NAVER 生态系统为起点 ， 连接搜索、电商、本地生活等日常服务 ，未来还将接入各种外部服务。 在个性设定方面，Bird 初次接触用户时会表现得较为谨慎，但随着用户逐渐敞开心扉，它将比任何人都更快地与用户熟络起来，展现出自身能力。随着使用次数增加，Bird 将更加深入地了解用户的喜好，更主动地…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T18:21:17+08:00",
+      "observedAt": "2026-12-17T18:48:46.343178+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "通信共享 / 多设备协同",
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "sharing",
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "3382438dad28eba615dae4601dcbd772de1ff518da93ca428c280908fd05a575"
+    },
+    {
+      "id": "25191dd7b5329e",
+      "title": "Link to Windows could get a more convenient, Bluetooth-first setup flow for Android",
+      "url": "https://www.androidauthority.com/microsoft-link-to-windows-bluetooth-first-setup-android-apk-teardown-3747555",
+      "summary": "It could simplify things for people who dislike having to set up Bluetooth pairing separately.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-17T16:36:25+08:00",
+      "observedAt": "2026-12-17T16:48:46.361005+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 44,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "2ab1b859de432d9cffc500f6c3e6e7eda332ee2d3317ddd7b94e91e6375296b0"
+    },
+    {
+      "id": "86f731a63283db",
+      "title": "Rfid 碰一碰烘焙零门槛：京东北美电器联名胶囊面包机 699 → 289 元直降",
+      "url": "https://www.ithome.com/1/043/538.htm",
+      "summary": "京东 JDear x 北美电器联名 T10 胶囊面包机日常国补价 699 元，今日叠加多重补贴后，仅需 289 元破冰新低。 官方预拌粉：与胶囊咖啡类似，此款支持“面包胶囊”，盒子 Rfid 与机器碰一碰后，倒入预拌粉即可（免配料）全自动出面包。 自己配料：配双自动投料盒（果干 + 酵母），自己配料成功率也会更高。 先领 5 折券： 点此领券 售价下方选择“ 京东组合购 ”， 加购 官方推荐的凑单品 → 领券结算，实付约 289 元： 京东 胶囊面包机 T10 北美电器 xJ…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T16:28:38+08:00",
+      "observedAt": "2026-12-17T16:48:46.361005+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 36,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "90fd45c1132df66fce4dffc685d4ff39dd0028e829d34dc08eb53bbb5adb53c4"
+    },
+    {
+      "id": "d4d75f09f37543",
+      "title": "赛力斯 AIROB 首款消费级四足机器人 Brio 首秀：搭载豆包模型，定位“全能物理 AI 助手”",
+      "url": "https://www.ithome.com/1/043/534.htm",
+      "summary": "IT之家 12 月 17 日消息，在今日的 2026 火山引擎 FORCE 原动力大会 AI+ 具身智能论坛上， 赛力斯 AIROB 首款消费级四足机器人 Brio 首次亮相 。 Brio 定位“ 全能物理 AI 助手 ”，采用类似机器狗的造型，底部为轮足设计，头部有两个用于显示眼睛的小屏幕，可以进行语音对话、显示表情。 据官方介绍， Brio 能够自主参与生活 ，管理好自身的状态，适应真实的物理世界，主动参与具体事务。 Brio 还可以主动建立关系 ，在被授权的前提下留存共…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T16:27:02+08:00",
+      "observedAt": "2026-12-17T16:48:46.361005+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 51,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "165d61ffe8bbd61d9f1c34597eadc9ba9372af3b9ef5a6fd8409194545738daa"
+    },
+    {
+      "id": "0e9c54e31d9d76",
+      "title": "单柜能装192颗海光DCU-4G，建十万卡集群为何偏选96卡？",
+      "url": "https://www.leiphone.com/category/chips/uJCt4fwRKl49sBid.html",
+      "summary": "过去，3000瓦是一个服务器机柜的功耗。如今，也可以是一颗国产AI芯片的功耗。 当192颗这样的芯片被装进同一个机柜，整机功耗突破1兆瓦，重量能超过4吨。 这是国产算力厂商在先进制程受限的背景下，给出的一种解题思路。单颗芯片的性能有差距，就通过更大规模的芯粒封装、更高的功耗以及更高速的片间互联，实现系统级高性能。 只是，随着越来越多的芯片被塞进超节点，原本困扰芯片设计厂商的工艺难题，也开始变成了数据中心的供电、散热、承重乃至投资回报问题。 国产算力可以用系统工程换取性能，但这…",
+      "source": "雷锋网",
+      "sourceWeight": 0.8,
+      "published": "2026-12-17T15:19:00+08:00",
+      "observedAt": "2026-12-17T17:48:46.324769+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "",
+      "score": 35,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "e94caed8a9b5767e1e5063a3fe9332754c372f27d4a01e59a41b8e14fe2b53d6"
+    },
+    {
+      "id": "4866a660ac525c",
+      "title": "韩国初创公司 Scouter Lab 推出“AI 镜片”：夹在普通眼镜上即可显示翻译、导航",
+      "url": "https://www.ithome.com/1/043/447.htm",
+      "summary": "IT之家 12 月 17 日消息，韩国初创公司 Scouter Lab 将在明年 1 月的 CES 2027 上演示一款重 23.5g 的夹片式 AI 显示器，夹在有度数的眼镜上就能显示 实时译文、字幕和导航指引 。 原型机采用透明屏幕，没有摄像头，用户轻声耳语也能操控。只要镜架适配，佩戴者就能直接夹上使用，无须更换镜片。 Scouter 配备一块 分辨率为 600×400 的透明屏幕 ，用于显示文字和图形。佩戴者无须查看手机或智能手表，就能直接在眼前看到实时语音翻译结果、导…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T14:50:02+08:00",
+      "observedAt": "2026-12-17T15:48:47.031262+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蓝牙 / BLE",
+        "蜂窝 / 5G / 6G",
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "cellular",
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 55,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "daa62f79809b477cb50e416ccec78c73546015ca283d620f9fb87e046b6a9d19"
+    },
+    {
+      "id": "747f38ab5ee47f",
+      "title": "GrapheneOS gets a useful update with Bluetooth fixes and better privacy controls",
+      "url": "https://www.androidauthority.com/grapheneos-update-version-2026121600-3747487",
+      "summary": "GrapheneOS version 2026121600 is rolling out, but Pixel 11 users are still stuck with experimental builds.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-17T13:52:43+08:00",
+      "observedAt": "2026-12-17T14:48:45.990201+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "升级/OTA",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "1c44d2751184c41755376aa421c7d6a2e067fe2a67e2c0c76a212e43bb0eab35"
+    },
+    {
+      "id": "13be3e70259fdf",
+      "title": "腾讯混元发布 Hy Image3.5，定位支持 Agentic 创作的专业图像生成模型",
+      "url": "https://www.ithome.com/1/043/296.htm",
+      "summary": "IT之家 12 月 17 日消息，腾讯混元今天（17 日）上午宣布推出支持 Agentic 创作的专业图像生成模型 ——Hy Image 3.5（混元图像 3.5），这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升。腾讯内部盲测显示，Hy Image3.5 较上一代 Hy Image3.5 preview 综合能力提升超过 30%。 Hy Image3.5 支持文生图和图生图，单次最多可上传 5 张图作为参考，多种尺寸比例输出，最高 2K …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T11:06:40+08:00",
+      "observedAt": "2026-12-17T11:48:45.980647+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 51,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "b3465f57dc38777d2f0064ae82175e8b57496387c2397ecd87e4f32ecc57b0aa"
+    },
+    {
+      "id": "9e7894d25677db",
+      "title": "微软开发反向跨设备接续功能：Win11 电脑任务可流转至手机继续处理",
+      "url": "https://www.ithome.com/1/043/214.htm",
+      "summary": "IT之家 12 月 17 日消息，据 Android Authority 报道，微软似乎正在为“连接至 Windows”（Link to Windows）开发一种新模式，让“跨设备恢复”（Cross-Device Resume）功能支持在手机上接续电脑上的任务。 目前，微软的“跨设备恢复”功能主要支持用户在手机上开始使用某个应用，然后在电脑上打开同一应用并无缝接续。但是，如果反向扩展这项功能，让用户在电脑上发起操作，然后再无缝转移到手机上会怎样呢？在“连接至 Windows”…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-17T08:50:13+08:00",
+      "observedAt": "2026-12-17T09:48:45.990765+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 49,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "f256b771c3d09cd2aba6be5e78a80c68f1c0ed1f8ac0691486d4c2eadfb594dd"
+    },
+    {
+      "id": "c0ccd27edd4a35",
+      "title": "Pixel Watch 5 LTE hits a record low with $170 off",
+      "url": "https://www.androidauthority.com/google-pixel-watch-5-deal-2-3747257",
+      "summary": "Our must-buy Google smartwatch is 34% off on Amazon in the 41mm LTE model with the Canyon finish.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-16T22:57:53+08:00",
+      "observedAt": "2026-12-16T23:48:45.890456+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "",
+      "score": 44,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "cf88952eb20995fe0b560c3d1afce17b12a82ea26c1c6b6e95915ec9aa82a681"
+    },
+    {
+      "id": "a38ff4947439bb",
+      "title": "苹果与美光扩大合作：斥资约 85 亿美元采购首个美国制造 LPDDR5X 内存，用于其自研 5G 基带",
+      "url": "https://www.ithome.com/1/043/155.htm",
+      "summary": "IT之家 12 月 16 日消息，苹果与美光科技今晚宣布达成一系列战略协议，扩大双方长期合作。 首先，双方将共同开发用于苹果自研 5G 蜂窝调制解调器的内存解决方案，并计划由美光位于美国弗吉尼亚州马纳萨斯的工厂负责生产。 根据苹果官方公告，此次合作涉及约 85 亿美元 （IT之家注：现汇率约合 570.12 亿元人民币） 的直接财务承诺，主要用于采购美光生产的内存产品。 此次合作的内存产品将采用美光 1α 制程技术，使用 LPDDR5X 低功耗内存。苹果表示，这将是美国本土首…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T22:19:10+08:00",
+      "observedAt": "2026-12-16T22:48:45.885236+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "苹果"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "合作/生态",
+      "score": 62,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "d99e1fb957984d4fbd1bb6caa2f16b5a6a72eda5e9a682eb542504f517a70a4d"
+    },
+    {
+      "id": "9824a50bbef17a",
+      "title": "消息称吉利与沃尔沃洽谈工厂产能协同，根特工厂拟导入吉利高端车型",
+      "url": "https://www.ithome.com/1/043/129.htm",
+      "summary": "IT之家 12 月 16 日消息，据每日经济新闻消息，吉利控股集团及旗下吉利汽车正在与沃尔沃汽车谈判， 双方计划就沃尔沃汽车比利时根特工厂、中国成都工厂的生产业务展开协同 。 针对比利时根特工厂，双方有望成立合资公司进行产能协同，该工厂继续生产沃尔沃品牌汽车的同时， 将导入吉利控股旗下全新高端车型 ，以此推进吉利在欧洲市场的本地化生产。 IT之家注意到，当地时间 12 月 15 日，沃尔沃汽车发布公告确认，正就涉及其根特和成都业务的潜在交易进行商讨。 沃尔沃汽车称相关商讨仍在…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T20:20:19+08:00",
+      "observedAt": "2026-12-16T20:48:45.835005+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 39,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "031d0765fe3853ca0a8dda5abf71169beb4caf2ce02d514ce941eb99129459d9"
+    },
+    {
+      "id": "89f257a0d0f29d",
+      "title": "联想异能者预告 Y800 小平板：8.8 英寸 165Hz 屏，支持 5G 双卡通话",
+      "url": "https://www.ithome.com/1/043/120.htm",
+      "summary": "IT之家 12 月 16 日消息，联想异能者今日预告，异能者平板 Y800 即将登场，定位“能打电话的 5G 便携平板”。 据介绍，这款新品搭载 8.8 英寸 165Hz 高刷电竞屏，可实现单手握持；支持 5G 双卡通话 ，拥有双 Type-C 接口，电池容量 6200mAh，最高可选 12GB+512GB；兼顾性能、通讯、娱乐与办公。 官方暂未公布更多信息，IT之家会持续关注并带来跟进报道。",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T20:11:08+08:00",
+      "observedAt": "2026-12-16T20:48:45.835005+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "联想"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同",
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "cellular",
+        "sharing",
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 63,
+      "insight": "",
+      "products": [
+        "平板"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "6b0b452c76ccee6272038a506492ddf104deda5d74c3ccba6d5f5cfc802e3720"
+    },
+    {
+      "id": "a8ed352fad4adc",
+      "title": "小米在 5G-A 及 6G 取得重要突破！手机射频团队论文入选全球半导体与电子器件领域顶会 IEDM 2026",
+      "url": "https://www.ithome.com/1/042/975.htm",
+      "summary": "IT之家 12 月 16 日消息，小米技术官方微博今日宣布， 小米手机射频团队论文成功入选全球半导体与电子器件领域顶会 IEDM 2026 。 小米技术官方表示， 此次入选标志着团队在面向 5G-A 及未来 6G 移动通信前瞻性技术探索中取得重要突破 ，这也是继 2025 年首次亮相 IEDM 后，团队创新成果再次获得国际顶尖学术平台认可。 IT之家从小米技术官方了解到，近日，第 72 届国际电子器件大会 IEDM 2026（International Electron De…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T17:50:22+08:00",
+      "observedAt": "2026-12-16T18:48:45.836685+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "小米"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "发布/首发",
+      "score": 71,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "e19b343af955d73d99a17bc7c7508b1448f646b9424944b6894153c5d1939557"
+    },
+    {
+      "id": "cd4593be8e9bc4",
+      "title": "美的尚喆：与华为、小米、TCL、海信等已打通智能家居互联互通链路，期待最快明年首批产品与消费者见面",
+      "url": "https://www.ithome.com/1/042/968.htm",
+      "summary": "IT之家 12 月 16 日消息，据新浪科技今日报道，美的集团全屋智能总经理尚喆在接受采访时透露， 《智能家居互联互通》强制性国家标准（简称：《国强标》）已正式进入产业化落地阶段 。今年 11 月，全国首次联调联试落地美的，来自家电、家居、汽车、手机等领域的首批 17 家企业携产品原型齐聚美的全球创新中心。 尚喆坦言，“首批 17 家企业为期两天的互联互通联合调试，标志着标准正式从文本协议走向产品落地， 这个进度远超我们的预期 ，家电互联互通的步伐比预想的更为坚定和迅速”。 …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T17:31:32+08:00",
+      "observedAt": "2026-12-16T17:48:45.827646+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "华为",
+        "小米"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "标准/规范",
+      "score": 61,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "78e7e9069d25f97c93569a29298079e7a673dc5d11c1889485e252725233c635"
+    },
+    {
+      "id": "2bcf32918741ee",
+      "title": "中国移动 03 星成功发射，主要用于开展手机宽带直连卫星等技术试验验证",
+      "url": "https://www.ithome.com/1/042/822.htm",
+      "summary": "IT之家 12 月 16 日消息，据央视新闻报道，北京时间 2026 年 12 月 16 日 11 时 21 分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭， 成功将中国移动 03 星、泰景六号卫星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。 中国移动官方介绍， 中国移动 03 星主要用于开展手机宽带直连卫星、卫星物联网和天地网络融合等技术试验验证 。 前期，工业和信息化部指导完成了相关卫星的国内频率协调，颁发了空间无线电台执照和无线电频率使…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T15:42:39+08:00",
+      "observedAt": "2026-12-16T16:48:45.855325+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "中国移动"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "卫星通信"
+      ],
+      "domainIds": [
+        "cellular",
+        "satellite"
+      ],
+      "event": "测试/商用",
+      "score": 55,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "3ef4313b95ac925776d033d6c730a428ff8b3087acb122f69eb08c0a45c05619"
+    },
+    {
+      "id": "99cfc8ae1c2e18",
+      "title": "微纳星空泰景六号超精细敏捷 SAR 卫星成功发射，全球最大多折伞天线在轨展开",
+      "url": "https://www.ithome.com/1/042/798.htm",
+      "summary": "IT之家 12 月 16 日消息，北京时间 2026 年 12 月 16 日 11 时 21 分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭， 成功将中国移动 03 星、泰景六号卫星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。 微纳星空今日发文宣布，其自主研制的泰景六号卫星搭载超大口径、高收纳比、高精度的多折伞状天线。卫星入轨后，太阳翼和伞天线顺利展开， 在轨展开后天线面积超过 30 平方米 。 公开资料显示， 这是目前全球最大的多折伞天线 …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T15:06:56+08:00",
+      "observedAt": "2026-12-16T15:48:45.788035+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "中国移动"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "专利",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "d79fe898f95ef38fdd4c5e43c6f94a9e60fafc22b45f6fe22278ad76e10c5452"
+    },
+    {
+      "id": "d93ab47da79b90",
+      "title": "全球最大多折伞天线在轨展开：微纳星空泰景六号超精细敏捷 SAR 卫星成功发射",
+      "url": "https://www.ithome.com/1/042/798.htm",
+      "summary": "IT之家 12 月 16 日消息，北京时间 2026 年 12 月 16 日 11 时 21 分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭， 成功将中国移动 03 星、泰景六号卫星发射升空 ，卫星顺利进入预定轨道，发射任务取得圆满成功。 微纳星空今日发文宣布，其自主研制的泰景六号卫星搭载超大口径、高收纳比、高精度的多折伞状天线。卫星入轨后，太阳翼和伞天线顺利展开， 在轨展开后天线面积超过 30 平方米 。 公开资料显示， 这是目前全球最大的多折伞天线 …",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T15:06:56+08:00",
+      "observedAt": "2026-12-16T16:48:45.855325+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "中国移动"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "专利",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "678e4b42484ae058c1b815a3982963b6ed563cb4d2bafe1be5ea081a82719e71"
+    },
+    {
+      "id": "615f754d8d73e4",
+      "title": "碳硅道统｜全维推演（19）盐水阿秒干涉：从哲学思辨到实证边界——液相阿秒与碳硅协同研究纲领的构建",
+      "url": "https://www.leiphone.com/category/industrynews/RLkwn5bXYH1P5pjo.html",
+      "summary": "《全民AI深挖计划188集》 承接本系列第18篇《有生于无：有限智能的显化-背景元认知与文明-碳硅共生》 我们看待事物，往往只盯住直观显现的现象，却容易忽略支撑现象发生的大量隐性背景条件。第18篇提出的“有生于无”，正是对这一认知局限的反思：我们所见的显化结果，依托于未必能被仪器完整捕捉的背景网络。哲学思辨不能替代实证检验，本文以苏黎世联邦理工Hans Jakob Wörner课题组（第一作者Angana Mondal）发表于《Nature》的液相阿秒干涉研究为锚点，将抽象思…",
+      "source": "雷锋网",
+      "sourceWeight": 0.8,
+      "published": "2026-12-16T14:03:00+08:00",
+      "observedAt": "2026-12-16T16:48:45.855325+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "cellular",
+        "sharing"
+      ],
+      "event": "",
+      "score": 36,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "2ea1e072b253c377bdb95e6c5777a3cf6167e0e20fc9417baf5f117d6c563382"
+    },
+    {
+      "id": "73dd68101b6a6c",
+      "title": "数据安全再敲警钟！国安部披露超 4000 万部日本手机定位信息泄露，位置授权不能大意",
+      "url": "https://www.ithome.com/1/042/674.htm",
+      "summary": "IT之家 12 月 16 日消息，《日经亚洲》一项调查披露：海量日本手机定位数据在海外数据市场上流通贩卖，涉及首相官邸、国会议事堂等 300 余处设施。据国家安全部公众号分享，相关数据时间跨度约一个月， 涵盖超过 4000 万条手机标识符记录 。 国家安全部提到，定位授权看似平常，背后却连着个人隐私、单位安全乃至国家安全， 需高度警惕、注意防范 。位置信息看起来只是手机里的一个坐标，但它往往和设备标识、停留时间、活动频次等绑定在一起。 单次定位可能只反映瞬时位置，持续的记录则…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-16T13:08:19+08:00",
+      "observedAt": "2026-12-16T13:48:46.216865+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "专利",
+      "score": 45,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "3ec7b701e0fca4945d86d5691e33c81c882d3930d814f5fee718e9f3eeb27a10"
+    },
+    {
+      "id": "55aed70daf1a97",
+      "title": "New Nest Wifi Pro and Google Home Speaker updates roll out [U: Firmware versions]",
+      "url": "https://9to5google.com/2026/12/15/nest-wifi-pro-firmware-update-dec-26",
+      "summary": "With the latest Google Home release notes , there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-16T00:01:00+08:00",
+      "observedAt": "2026-12-21T08:30:00.511328+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "0ba72e368682a0138a7e948c629dced25cdef138ca4bacc286724b5555ca7fdc"
+    },
+    {
+      "id": "ae0074d3cdfb98",
+      "title": "软银在日本市场推出 5G SA 网络专属活动标识，手机状态栏运营商信息可直接显示场馆名称",
+      "url": "https://www.ithome.com/1/042/437.htm",
+      "summary": "IT之家 12 月 15 日消息，据日媒 K-Tai 报道，日本运营商软银宣布推出一项新功能，当用户在活动现场等场所连接其 5G SA 网络时，手机状态栏将显示活动专属的网络标识，其中包含活动名称或场馆名称等信息。 据报道，该项目由软银与活动主办方合作推出， 是日本移动通信运营商首次尝试此类服务 ，首个应用场景为音乐活动“Spotify On Stage Tokyo 2026 -10th Anniversary Special-”，该活动将于 12 月 19 日至 20 日在…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-15T19:21:10+08:00",
+      "observedAt": "2026-12-15T21:48:46.335602+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "发布/首发",
+      "score": 53,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "e9d2bd7cdae157c0852f23ac8264942f2f13afe476e4ff12524880d8ca8f6250"
+    },
+    {
+      "id": "8f3c09f00ffdf6",
+      "title": "HONOR Connect：跨品牌互传 / NFC 一碰传 / 网络共享",
+      "url": "https://www.honor.com/cn/tech/connect",
+      "summary": "荣耀手机与荣耀手机或荣耀平板一碰传图片、传视频、传文档等，还可一碰游戏组队、一碰分享观影、一碰分享抢票等。 *MagicOS 10 及以上版本支持。 *生态应用一碰组队或分享，后续 OTA 升级支持，且需要在应用市场更新生态应用至最新版本。 无 WLAN 下，平板和电脑一键连接手机的网络，无需开热点、输密码，随时随地办公学习。 手机和平板共享使用电脑的键盘和鼠标，设备间用鼠标拖拽互传文件，发挥各设备优势高效完成工作和学习。 三指下滑，万物皆可收藏。网页、图片、视频、文档等多种素材三指通收，收藏的素材还可在同账号设备间同步跨设备自由调用。 打开荣耀与 iPhone 手机的 NFC 开关，两部手机即可一碰互传文件，好玩又快捷。多张图片或文件互传时，需选中点击分享后一碰互传。 *当前仅支持荣耀Magic V Flip2、荣耀Magic V5、以及系统版本为MagicOS 10及以上且支持NFC的机型。 *iPhone 13 及以上型号支持，且版本为 iOS 17.0 及以上。 荣耀手机、平板和笔记本电脑可与 iPhone、iPad 自由互传图片、动图、视频、文件等。 苹果设备需在 App Store 下载“荣耀互联” 。 荣耀手机与 iPhone 绑定后，iPhone 无网或网络不好时，无需输入密码也不需要动荣耀手机，只需要在荣耀互联 APP 中一键开启荣耀手机热点即可使⁠用。 *支持的耳机型号，请参考 跨品牌耳机互联支持清单 。 荣耀手机或平板可与 Mac 电脑互传图片、动图、视频、文件等。 Mac需要下载安装 “荣耀互联” 。 荣耀手机可与 Mac 电脑一碰传输图片、动图、视频、文件等。 Mac需要下载安装 “荣耀互联” 。 荣耀手机或平板可共享屏幕至 Mac 电脑，共享后可拖拽互传文件、剪切板跨端粘贴等。Mac需要下载安装 “荣耀互联” 。 Mac 与荣耀折叠屏或平板连接同一 WLAN、登录同一荣耀账号后，Mac 在荣耀互联界面可将荣耀折叠屏或平板作为拓展屏幕或镜像屏幕使用，一屏开会，一屏处理文档，双屏协同办公更高效。 Mac需要下载安装 “荣耀互联” 。 Mac 与荣耀手机或平板连接同一 WLAN、登录同一荣耀账号后，Mac 在荣耀互联界面中可查看、下载和管理手机或平板中的图片、视频、文件等，文件高效协同无缝衔接。 Mac需要下载安装 “荣耀互联” 。 朋友聚会传合照，荣耀与 OPPO、vivo、小米无需安装 APP 一碰即刻分享。 *荣耀手机或平板需 MagicOS 11 及以上版本。 *支持的耳机型号，请参考 跨品牌耳机互联支持清单 。 荣耀与华为鸿蒙设备可轻松免流量互传。 在对应手机上打开荣耀分享和华为分享开关，即可跨品牌自由分享。 荣耀拥抱生态，加入互传联盟，可与小米、OPPO、vivo 等安卓设备互传。打开双方手机互传开关，即可跨品牌自由分享。 荣耀手机或平板可与其他品牌 Windows 笔记本电脑互传图片、视频、文件等。 Windows 需 “荣耀互联” 后使用。 荣耀手机或平板可共享屏幕至其他 Windows 笔记本电脑，共享后可拖拽互传文件、剪切板跨端粘贴等。Windows 电脑需 “荣耀互联” 。",
+      "source": "HONOR Connect 官方功能页",
+      "sourceWeight": 1.4,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [
+        "华为",
+        "荣耀",
+        "小米",
+        "OPPO",
+        "vivo",
+        "苹果"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "蜂窝 / 5G / 6G",
+        "Wi-Fi / WLAN",
+        "通信共享 / 多设备协同",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "cellular",
+        "wifi",
+        "sharing",
+        "nfc"
+      ],
+      "event": "升级/OTA",
+      "score": 78,
+      "insight": "",
+      "products": [
+        "手机",
+        "平板",
+        "笔记本"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "02b39fca37120bd85d614123156c18e42f2bf2411c0f9e191ad7bc9ddb355a81"
+    },
+    {
+      "id": "160363df2a60ba",
+      "title": "Xiaomi HyperConnect：贴贴分享 / 通信共享 / 跨设备协同",
+      "url": "https://hyperos.mi.com/continuity/abilities/ab0018",
+      "summary": "与另一个小米手机或iPhone的NFC区域靠近，即可快速分享 双方亮屏解锁，且开启 NFC、蓝牙和 WLAN。 分享 WLAN 密码：已连接 WLAN 时 ，打开 WLAN 列表页或点击已连接 WLAN ，进入分享弹窗界面 在 iPhone “照片”、“文件”、“通讯录”、“Safari 浏览器”中点击“共享”，在分享弹窗中选择并进入“小米互联服务” App ，随后头部贴近小米手机NFC区域。 分享 WLAN 密码：已连接 WLAN 时 ，打开 WLAN 列表页并点击已连接 WLAN ，进入分享弹窗界面 小米手机需升级至 Xiaomi HyperOS 3 及以上，也可在设置页搜索小米互传，查看“贴贴分享”设置项确认是否支持。",
+      "source": "Xiaomi HyperConnect 官方功能页",
+      "sourceWeight": 1.4,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [
+        "小米",
+        "苹果"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "Wi-Fi / WLAN",
+        "通信共享 / 多设备协同",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "wifi",
+        "sharing",
+        "nfc"
+      ],
+      "event": "升级/OTA",
+      "score": 76,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "6b4afdfe6330931e5e4c78901a994d017b3a434152455e71a2664d422f9d175a"
+    },
+    {
+      "id": "458e2981733fdd",
+      "title": "vivo 手机与平板通信共享：电话 / 短信 / 网络共享",
+      "url": "https://www.vivo.com.cn/service/questions/all?categoryId=187",
+      "summary": "手机和平板电脑都升级到支持通信共享功能的系统版本后，可以在两端设备均登陆了同一vivo账号、均开启蓝牙和WLAN开关时，使用通信共享功能，在平板电脑上获得更全面的电话、信息、网络共享能力。 第一步：设置通信共享 1. 两台设备均已登录相同vivo账号； 2. 两台设备均已开启蓝牙开关、WLAN开关，且在使用过程中始终保持开启状态（共享网络时，需要确保当前手机和平板电脑未连接WLAN，可以在两台设备上前往“设置”-“WLAN”，选中当前已连接的WLAN，选择“断开连接”）； 3. 在手机和平板电脑上前往“设置“-“连接中心”-“通信共享”，确保两台设备均开启电话共享、信息共享、网络共享开关。 第二步：通过以下两种方式使用通信共享 1. 手动连接通信共享：从平板电脑顶部滑出控制中心，在多设备互联点击手机图标，在菜单中选择开始通信共享；待通知栏出现通信共享中，表示连接成功。（如控制中心无连接中心面板，可前往“设置”-“控制中心”中，打开“显示连接中心”）； 2. 自动连接通信共享：在平板电脑上前往“设置“-“连接中心”-“通信共享”，将“自动连接通信共享”开关打开。手机与平板靠近，待通知栏出现“通信共享中”通知，或者桌面Dock栏出现信息、电话应用图标，表示连接成功。 *注： 1、手机和平板电脑的设置→多设备互联设置中，原有的电话接力、网络共享功能，已经整合到设置→多设备互联→通信共享功能 层级下，升级为新的电话共享、网络共享功能。 2、手机和平板电脑都升级到支持通信共享功能的系统版本后，可以在两端设备均登陆了同一vivo账号、均开启蓝牙和WLAN开关时，使用通信共享功能，在平板电脑上获得更全面的电话、信息、网络共享能力。 3、仅手机或平板电脑一端设备支持通信共享功能时，可以继续使用原有的通话接力、网络共享功能。多设备互联设置中，电话共享开关将管理通话接力功能，新的网络共享开关将管理原有的网络共享功能。 4、双5G网络共享仅支持部分手机，以实际机型为准。",
+      "source": "vivo 通信共享官方支持页",
+      "sourceWeight": 1.4,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [
+        "vivo"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "蜂窝 / 5G / 6G",
+        "Wi-Fi / WLAN",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "cellular",
+        "wifi",
+        "sharing"
+      ],
+      "event": "升级/OTA",
+      "score": 72,
+      "insight": "",
+      "products": [
+        "手机",
+        "平板"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "125325ab60cca9a71ca9f4b4b6a3a08f4e2c29ae193ca054e6b6ddfb1e3132e6"
+    },
+    {
+      "id": "2fd5b90b10d79f",
+      "title": "Huawei HarmonyOS 7：通信共享 / 星闪 / 跨设备连接",
+      "url": "https://consumer.huawei.com/cn/harmonyos-7",
+      "summary": "推荐热点资讯内容，为你梳理重点、深度解读 5 ， 长文也能一眼即⁠明。 聚会时与朋友合拍留念，手机 碰一碰分享 ，一次可对多台设备分享照片、 视频⁠ 19 ，同时分享，快乐加⁠倍。 碰一碰加密 传输，隐私不出圈。传输时只需轻点屏幕， 卡片翻转即可加密输送⁠ 20 ，隐私内容稳妥传⁠递。 聚会不散场，开黑继续嗨。手机一碰一传， 游戏安装包秒传 队友， 不用流量、不用下载，碰完即装 20 ，装好即刻开⁠黑！ 跨设备，一碰传 。在创作画布上，手机碰在哪儿，素材就贴在哪儿 21 ， 高效创作更对⁠“位”。 画面仅供示意，搭载 HarmonyOS 7 的手机支持与搭载 HarmonyOS 5 及以上版本的手机本端向对端一碰多分享，具体支持的设备、机型、服务和界面以实际为⁠⁠准。",
+      "source": "Huawei HarmonyOS 7 官方功能页",
+      "sourceWeight": 1.4,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [
+        "华为"
+      ],
+      "domains": [
+        "星闪 / NearLink",
+        "Wi-Fi / WLAN",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "nearlink",
+        "wifi",
+        "sharing"
+      ],
+      "event": "升级/OTA",
+      "score": 68,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "74602b292515842bc2138a1529335c837d9f4cdc768c023198967540d5ef7a35"
+    },
+    {
+      "id": "1fd5bb7437a3b6",
+      "title": "MediaTek and Ericsson Achieve World’s First Successful Multi-vendor Pre-6G Joint Field Trial with T-Mobile US",
+      "url": "https://www.mediatek.com/press-room/mediatek-and-ericsson-achieve-worlds-first-successful-multi-vendor-pre-6g-joint-field-trial-with-t-mobile-us",
+      "summary": "",
+      "source": "MediaTek 新闻",
+      "sourceWeight": 1.3,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [
+        "联发科",
+        "爱立信"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "测试/商用",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "高权重行业来源",
+      "evidenceClass": "source-industry",
+      "confidence": 72,
+      "contentHash": "8d1c52cadbebf364a44c42a0a081f1f62b320758d1211aa81304d78edd22a562"
+    },
+    {
+      "id": "cd43cfcdf17232",
+      "title": "MediaTek and Samsung Achieve 3Tx 5-Layer Uplink Breakthrough, Setting New Benchmark for 5G Uplink Speed",
+      "url": "https://www.mediatek.com/press-room/mediatek-and-samsung-achieve-3tx-5-layer-uplink-breakthrough-setting-new-benchmark-for-5g-uplink-speed",
+      "summary": "",
+      "source": "MediaTek 新闻",
+      "sourceWeight": 1.3,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [
+        "三星",
+        "联发科"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "高权重行业来源",
+      "evidenceClass": "source-industry",
+      "confidence": 72,
+      "contentHash": "dcae2f958b362a2fc74bab2b7c13fbc48428420e01940abea8c88a25ee51d06b"
+    },
+    {
+      "id": "5384a18c222dba",
+      "title": "First 6G RAN study approved",
+      "url": "https://www.3gpp.org/news-events/3gpp-news/6g-38914",
+      "summary": "",
+      "source": "3GPP",
+      "sourceWeight": 1.45,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "标准/规范",
+      "score": 42,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "57b625c9cbe90c92dfcff453ccc46a320174bb6c6a49d50083e74d7267ec90aa"
+    },
+    {
+      "id": "9248a0ac97d026",
+      "title": "Study on Modernization of Specification Format and Procedures for 6G August 12, 2026",
+      "url": "https://www.3gpp.org/news-events/3gpp-news/21-802",
+      "summary": "",
+      "source": "3GPP",
+      "sourceWeight": 1.45,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "标准/规范",
+      "score": 42,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "982f24aed9002673db9afc7e949c4951508c16790247271925bb64c75d2e59a5"
+    },
+    {
+      "id": "be5c8e1989a024",
+      "title": "Mission Critical looks to 6G June 16, 2026",
+      "url": "https://www.3gpp.org/news-events/3gpp-news/mcx-ccw26",
+      "summary": "",
+      "source": "3GPP",
+      "sourceWeight": 1.45,
+      "published": null,
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": true,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "",
+      "score": 32,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "d8d25f3af2ea142b654dca7197b41a789ff134952fbff2cc469690f846a1d615"
+    },
+    {
+      "id": "3ec8f22edac44f",
+      "title": "八位堂 GC 蓝牙手柄国行发售：设计灵感源自 GameCube 控制器，本体 269 元",
+      "url": "https://www.ithome.com/1/041/938.htm",
+      "summary": "IT之家 12 月 15 日消息，八位堂 (8BitDo) 现已启动 GC 蓝牙手柄的国行销售。这一型号 设计灵感源自 GameCube 控制器 ，机身造型、按键布局、哑光表面、外壳纹理均得到继承，本体到手价 269 元。 八位堂 GC 蓝牙手柄 配备霍尔效应传感器线性扳机 、 八角限位 TMR 传感器摇杆 ，内嵌单转子马达， 新增与原版 Z 肩键对称的 ZL 按键 ，并添加了截图按键。 该设备支持三模连接， 兼容 Windows 以及 Nintendo Switch 1/2…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-15T11:07:16+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 36,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "045910be395b7fc724740b1a55b958de61aa1958d7b79708924dd83f2626f090"
+    },
+    {
+      "id": "dce0ef5e880d47",
+      "title": "This Android Auto user figured out how to play GTA 6 on their car’s display",
+      "url": "https://www.androidauthority.com/gta-6-stream-to-android-auto-3746254",
+      "summary": "We got GTA 6 on Android Auto before a PC release.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-15T02:48:09+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 59,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "8e2606f56e4851576d8ddc3feeafa6570f950e15f67c30ac02a0676023732a53"
+    },
+    {
+      "id": "e63dae5d336b1a",
+      "title": "Android Auto’s big redesign has a treat for music lovers: Dolby Atmos",
+      "url": "https://www.androidauthority.com/android-auto-dolby-atmos-3746240",
+      "summary": "This upgrade is music to your ears.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-15T02:16:31+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "升级/OTA",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "b1dea0b22c767fb97e85644815b2f3bd2e9c9b26559310f8321729d132eb05a6"
+    },
+    {
+      "id": "73a836df30852c",
+      "title": "Deals: Galaxy Watch 9/Ultra 2 up to $192 off, aluminum Kindle, AirFly Drive Android Auto $32, Nothing Headphone (a), more",
+      "url": "https://9to5google.com/2026/12/14/deals-galaxy-watch-9-ultra-2-kindle-airfly-drive",
+      "summary": "Today’s 9to5Toys Lunch Break is headlined by the latest Galaxy Watch releases – Galaxy Watch 9 and Galaxy Watch Ultra 2 have hit Amazon all-time lows, but you can score them for even less down below with the Ultra 2 at up to $192 off and Wa…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-15T00:48:41+08:00",
+      "observedAt": "2026-12-21T08:30:00.511328+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "三星",
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 43,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "d54e10fa5329c27ab6d8c6bff9601a62c8eaaafb725b574c258c0c58600651cb"
+    },
+    {
+      "id": "4373e58c07fba0",
+      "title": "Review: AAWireless Nano is the tiny wireless Android Auto adapter my car needed",
+      "url": "https://9to5google.com/2026/12/14/aawireless-nano-android-auto-carplay-review",
+      "summary": "Wireless Android Auto is one of those things that’s hard to just stop using. Once you start driving with it, you just don’t want to give it up. But after dealing with “the usual” wireless Android Auto adapters in my new car for the past few…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-14T23:45:00+08:00",
+      "observedAt": "2026-12-21T08:30:00.511328+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 37,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "1af7e38d3dbd48b46be5cabba11e1bd78dc3a324b23660b9c8744a62c3db2b37"
+    },
+    {
+      "id": "ff6e0f6be52866",
+      "title": "Android Auto’s redesign is already breaking unofficial video apps like Xtream Player",
+      "url": "https://www.androidauthority.com/android-auto-redesign-toolbar-breaks-xtream-player-3746128",
+      "summary": "Xtream Player has added a black bar to counter the recent Android Auto design tweak.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-14T22:02:56+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 44,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "3aeaab9174edbcbeab8cd599a5888e43b721c5c0083fecc68cdb98d568996985"
+    },
+    {
+      "id": "7420702bc48f35",
+      "title": "Android Auto redesign will probably remove your weather card again, at least for now",
+      "url": "https://9to5google.com/2026/12/14/android-auto-redesign-will-probably-remove-your-weather-card-again-at-least-for-now",
+      "summary": "The Android Auto redesign is here in beta , but you might lose one thing in this first release, as the weather card has vanished. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-14T20:30:00+08:00",
+      "observedAt": "2026-12-21T08:30:00.511328+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "ad0161c3a886e5bae7c237a5983d07bf8533c8fad46dbccffb31c954c399af63"
+    },
+    {
+      "id": "439c61c1f9a2a3",
+      "title": "从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti",
+      "url": "https://www.tmtpost.com/8239782.html",
+      "summary": "在BCMA这个靶点上，辉瑞和强生几乎在同一时间按下了加速键。",
+      "source": "钛媒体",
+      "sourceWeight": 0.8,
+      "published": "2026-12-14T18:04:59+08:00",
+      "observedAt": "2026-12-14T18:48:45.823431+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "",
+      "score": 35,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "89fd59a688d6648dcf7ece7f2b2587fcb40b1d5338a6352d8a6f4a41ffa5ae7c"
+    },
+    {
+      "id": "25d98092c6a3b8",
+      "title": "Google is weighing automatic theme switching for Android Auto, and most readers want it",
+      "url": "https://www.androidauthority.com/android-auto-light-mode-poll-results-3746012",
+      "summary": "Most drivers want Android Auto to pick the theme for them.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-14T18:00:26+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 44,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "29440f654c8ae6752b134e7d5f76689bc66c5ef117961cb2250c61a3ce6c5b2e"
+    },
+    {
+      "id": "4fd18ab4543263",
+      "title": "How I’m preparing my Android Auto setup for a 2,500-mile road trip",
+      "url": "https://www.androidauthority.com/how-to-setup-android-auto-road-trip-3744489",
+      "summary": "A glitch at hour six is no joke. Here's how I'm prepping Android Auto for my longest road trip yet.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-14T18:00:07+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 44,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "a5a9e3652c02d4c46632bb19ba946584528e341cb477738f582c4d20f4afd0b9"
+    },
+    {
+      "id": "458a2efd1da97e",
+      "title": "我国长征十二号成功发射卫星互联网低轨 31 组卫星",
+      "url": "https://www.ithome.com/1/041/640.htm",
+      "summary": "IT之家 12 月 14 日消息，据央视新闻报道，北京时间 2026 年 12 月 14 日 15 时 25 分，我国在海南商业航天发射场使用长征十二号运载火箭，成功将卫星互联网低轨 31 组卫星发射升空，卫星顺利进入预定轨道，发射任务获得圆满成功。 IT之家查询获悉，长征十二号运载火箭由中国航天科技集团八院抓总研制，全长约 62 米，采用两级构型，是我国首型 4 米级直径运载火箭，也是目前我国运载能力最大的单芯级火箭， 主打低轨星座组网等商业任务 ，并在长征系列火箭中首次使…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T17:13:21+08:00",
+      "observedAt": "2026-12-14T17:48:45.824529+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "Wi-Fi / WLAN",
+        "卫星通信"
+      ],
+      "domainIds": [
+        "wifi",
+        "satellite"
+      ],
+      "event": "",
+      "score": 37,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "ac9712e228b85de81e047b00ed8e158b4ba35bab412b702aea9bca1ec456d72c"
+    },
+    {
+      "id": "ade5ffe9105df1",
+      "title": "甘肃会宁发生 5.8 级地震：工信部披露灾区已启动 5G 异网漫游服务，通信网络运行平稳",
+      "url": "https://www.ithome.com/1/041/555.htm",
+      "summary": "IT之家 12 月 14 日消息，据中国地震台网正式测定，2026 年 12 月 14 日 5 时 13 分，在甘肃白银市会宁县（北纬 35.79 度，东经 105.38 度）发生 5.8 级地震，震源深度 10 公里。 据工信部最新披露，截至今天 10 时，甘肃省白银市会宁县地震灾区累计退服基站 27 站， 目前当地通信企业已启动 5G 异网漫游服务，通信网络运行平稳。 同时，工信部已派工作组指导现场应急通信抢修和保障工作，各电信企业累计出动抢险人员 64 人、保障车 21…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T15:06:33+08:00",
+      "observedAt": "2026-12-14T15:48:45.843904+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "Wi-Fi / WLAN",
+        "卫星通信"
+      ],
+      "domainIds": [
+        "cellular",
+        "wifi",
+        "satellite"
+      ],
+      "event": "",
+      "score": 42,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "fb7436b3e2b96fa2eae4568bcfb4ec21c862a4133562bf940d52b4baae0c0a2e"
+    },
+    {
+      "id": "69ff1e3c00c2e0",
+      "title": "Google is finally working on a Bluetooth audio upgrade users asked for in 2019",
+      "url": "https://www.androidauthority.com/android-18-beta-1-sbc-dual-channel-mode-teardown-3745931",
+      "summary": "Your old Bluetooth speaker could soon sound better.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-14T14:57:41+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "升级/OTA",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "35078ffb6e2da19764044751f5ee3f0eae8da8c88c4907ceb72de105533452ab"
+    },
+    {
+      "id": "eb5a98509fc5d9",
+      "title": "荣耀 X10 Note“阔直板”手机规格曝光：7.5 英寸 1080P LCD 面板、搭载骁龙入门级 5G 芯片 SM4450P",
+      "url": "https://www.ithome.com/1/041/535.htm",
+      "summary": "IT之家 12 月 14 日消息，博主 @数码闲聊站发文，曝光了荣耀 X10 Note“阔直板”手机规格信息，该机有望于本月中下旬登场。 IT之家综合近期爆料获悉，该机提供曜石黑、月影白和鸿福红三款配色，正面配备一块 7.5 英寸 16:9 比例 1080P LTPS LCD 居中单孔面板（支持手写笔），搭载骁龙入门级 5G 芯片 SM4450P（注：骁龙 4 Gen 2 标准版内部编号为 SM4450，预计 SM4450P 是其变体），匹配 50Mp 主摄，手机内置 880…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T14:54:20+08:00",
+      "observedAt": "2026-12-14T15:48:45.843904+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "荣耀",
+        "高通"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "发布/首发",
+      "score": 66,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "6b5c14596bd3b2cbc7d751abb35ccd997c632f0125e76d7e9cbe639df7be4bc8"
+    },
+    {
+      "id": "94721265cc24ff",
+      "title": "Samsung Galaxy XCover8 and Galaxy A18 5G get FCC certified",
+      "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php",
+      "summary": "Samsung launched the Galaxy XCover7 back in January 2024, and its successor is now going through certifications. The Galaxy XCover8 has been approved by the FCC with the model number SM-G586U. The U suffix points to a US variant, just like …",
+      "source": "GSMArena",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T12:33:02+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "三星"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "认证/入网",
+      "score": 60,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "ebf03b838a65c444dfd89814c5b9b530ca96a0943b010090d563c2d809682b79"
+    },
+    {
+      "id": "1222db6ed152e3",
+      "title": "HONOR Connect：跨品牌互传 / NFC 一碰传 / 网络共享",
+      "url": "https://www.honor.com/cn/tech/connect",
+      "summary": "荣耀手机与荣耀手机或荣耀平板一碰传图片、传视频、传文档等，还可一碰游戏组队、一碰分享观影、一碰分享抢票等。 *MagicOS 10 及以上版本支持。 *生态应用一碰组队或分享，后续 OTA 升级支持，且需要在应用市场更新生态应用至最新版本。 无 WLAN 下，平板和电脑一键连接手机的网络，无需开热点、输密码，随时随地办公学习。 手机和平板共享使用电脑的键盘和鼠标，设备间用鼠标拖拽互传文件，发挥各设备优势高效完成工作和学习。 三指下滑，万物皆可收藏。网页、图片、视频、文档等多种素材三指通收，收藏的素材还可在同账号设备间同步跨设备自由调用。 打开荣耀与 iPhone 手机的 NFC 开关，两部手机即可一碰互传文件，好玩又快捷。多张图片或文件互传时，需选中点击分享后一碰互传。 *当前仅支持荣耀Magic V Flip2、荣耀Magic V5、以及系统版本为MagicOS 10及以上且支持NFC的机型。 *iPhone 13 及以上型号支持，且版本为 iOS 17.0 及以上。 荣耀手机、平板和笔记本电脑可与 iPhone、iPad 自由互传图片、动图、视频、文件等。 苹果设备需在 App Store 下载“荣耀互联” 。 荣耀手机与 iPhone 绑定后，iPhone 无网或网络不好时，无需输入密码也不需要动荣耀手机，只需要在荣耀互联 APP 中一键开启荣耀手机热点即可使⁠用。 *支持的耳机型号，请参考 跨品牌耳机互联支持清单 。 荣耀手机或平板可与 Mac 电脑互传图片、动图、视频、文件等。 苹果设备需在 App Store 下载“荣耀互联” 。 荣耀手机可与 Mac 电脑一碰传输图片、动图、视频、文件等。 苹果设备需在 App Store 下载“荣耀互联” 。 荣耀手机或平板可共享屏幕至 Mac 电脑，共享后可拖拽互传文件、剪切板跨端粘贴等。Mac 需要在 App Store 下载“荣耀互联” 。 Mac 与荣耀折叠屏或平板连接同一 WLAN、登录同一荣耀账号后，Mac 在荣耀互联界面可将荣耀折叠屏或平板作为拓展屏幕或镜像屏幕使用，一屏开会，一屏处理文档，双屏协同办公更高效。 苹果设备需在 App Store 下载“荣耀互联” 。 Mac 与荣耀手机或平板连接同一 WLAN、登录同一荣耀账号后，Mac 在荣耀互联界面中可查看、下载和管理手机或平板中的图片、视频、文件等，文件高效协同无缝衔接。 苹果设备需在 App Store 下载“荣耀互联” 。 朋友聚会传合照，荣耀与 OPPO、vivo、小米无需安装 APP 一碰即刻分享。 *荣耀手机或平板需 MagicOS 11 及以上版本。 *支持的耳机型号，请参考 跨品牌耳机互联支持清单 。 荣耀与华为鸿蒙设备可轻松免流量互传。 在对应手机上打开荣耀分享和华为分享开关，即可跨品牌自由分享。 荣耀拥抱生态，加入互传联盟，可与小米、OPPO、vivo 等安卓设备互传。打开双方手机互传开关，即可跨品牌自由分享。 荣耀手机或平板可与其他品牌 Windows 笔记本电脑互传图片、视频、文件等。 Windows 需 下载“荣耀互联” 后使用。 荣耀手机或平板可共享屏幕至其他 Windows 笔记本电脑，共享后可拖拽互传文件、剪切板跨端粘贴等。Windows 电脑需 下载“荣耀互联” 。",
+      "source": "HONOR Connect 官方功能页",
+      "sourceWeight": 1.4,
+      "published": null,
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": true,
+      "vendors": [
+        "华为",
+        "荣耀",
+        "小米",
+        "OPPO",
+        "vivo",
+        "苹果"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "蜂窝 / 5G / 6G",
+        "Wi-Fi / WLAN",
+        "通信共享 / 多设备协同",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "cellular",
+        "wifi",
+        "sharing",
+        "nfc"
+      ],
+      "event": "升级/OTA",
+      "score": 78,
+      "insight": "",
+      "products": [
+        "手机",
+        "平板",
+        "笔记本"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "dc90a5aafe02e9f1da2f2f7c7c48b6f67528deb14a266a71ad84ca025a8c8449"
+    },
+    {
+      "id": "b5f5916c216480",
+      "title": "荣耀 HONOR Life FlyClip 3 开放式蓝牙耳机上架：43 小时续航、主打“空气感佩戴”",
+      "url": "https://www.ithome.com/1/041/398.htm",
+      "summary": "IT之家 12 月 14 日消息，HONOR Life FlyClip 3 开放式蓝牙耳机现已在京东上架，该耳机主打“空气感佩戴”，提供 43 小时续航，不过尚未公布价格信息。 该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。充电盒重量为 35.3g，外壳涂覆准分子手感漆，具有防滑、耐刮且不易沾染指纹特性。 该耳机通过了 Hi-Res Wireless 认证，支持 LHDC 5.0、AAC 及 SBC 音频编码，内部搭载 10…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T11:37:24+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "荣耀"
+      ],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "认证/入网",
+      "score": 61,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "b3586a7671c821118a082a6f9ec0d469e5c7708169c4adc5631b061a465d42fe"
+    },
+    {
+      "id": "0e83007dfd53ec",
+      "title": "小米澎程汽车获 OTA 1.20 版本更新：迎来全域领航辅助、苹果 iPhone 数字钥匙等特性",
+      "url": "https://www.ithome.com/1/041/351.htm",
+      "summary": "IT之家 12 月 14 日消息，小米澎程（SkyNomad）今日发布 OTA 1.20 版本，带来 1.20 版 HyperOS 功能更新，内容涵盖辅助驾驶、智能座舱两大维度，包含多项新增功能与体验优化。 IT之家附主要更新内容如下： 辅助驾驶 01｜行车辅助（优化） 城市领航辅助功能的使用体验 高速领航辅助功能的使用体验 \" 端到端辅助驾驶 \" 升级更名为 \" 全域领航辅助 \"，车位级领航功能覆盖更多热门商圈和写字楼，可领航直达电梯口、充电桩车位，通行更从容 02｜泊车辅…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T10:10:29+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "小米",
+        "苹果"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "sharing",
+        "nfc"
+      ],
+      "event": "发布/首发",
+      "score": 59,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "9057d51dc4a3f961c64f8d2c3e5d9cae3c7bf86a64b4383139b636ac2511e1cf"
+    },
+    {
+      "id": "73f012b5cb9376",
+      "title": "小米 SU7 / Ultra 车型获 OTA 1.20 版本更新：新增苹果 iPhone 数字钥匙、组队出行等功能",
+      "url": "https://www.ithome.com/1/041/349.htm",
+      "summary": "IT之家 12 月 14 日消息，小米现已为旗下 SU7 / Ultra 车型发布 OTA 1.20 版本（Xiaomi HyperOS 1.20）更新，带来多项新增功能与体验优化，更新内容分为辅助驾驶、智能座舱两大维度，覆盖行车辅助、泊车辅助、地图导航、影音娱乐、人车家全生态等多个模块。 IT之家附主要更新内容如下： 辅助驾驶 行车辅助 新增： 疲劳分心报警提示关闭按钮：系统发出疲劳分心报警时，可通过弹窗上「我知道了」按钮关闭。 优化： 优化 城市领航辅助 使用体验：优化系…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T10:06:04+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "小米",
+        "苹果"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同",
+        "LBS / 定位 / UWB",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "sharing",
+        "lbs",
+        "nfc"
+      ],
+      "event": "发布/首发",
+      "score": 64,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "9563f64bc26b47119e27d5dd50a18871f350a767bfffb95379f7d49d204f43e6"
+    },
+    {
+      "id": "2bb306b388b3b3",
+      "title": "特斯拉手机车钥匙新增防盗功能：手机静止时车辆无法启动",
+      "url": "https://www.ithome.com/1/041/301.htm",
+      "summary": "IT之家 12 月 14 日消息，特斯拉悄然为手机车钥匙新增了一项防盗功能：如果你的手机在一段时间内没有移动过，你的特斯拉将无法启动。 用户 @BLKMDL3 将一部备用 iPhone 遗落在他的 Model 3 中后发现了这项功能。他在 X（原推特）上表示，车子“无法启动，因为它检测到手机处于静止状态”。屏幕上弹出了“检测到手机钥匙处于静止状态”的提示，并要求他操作手机钥匙以启动车辆。 据IT之家了解，这项功能其实并不是为了防范手机被遗忘在车内。手机钥匙的原理是，当你拿着手…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T09:04:46+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "苹果"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "sharing",
+        "nfc"
+      ],
+      "event": "",
+      "score": 51,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "98471d04b0372e0f145e48617b5825757fa69ad2baec81d432ad32b45bc3fe5a"
+    },
+    {
+      "id": "cd799ad1474b89",
+      "title": "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行",
+      "url": "https://www.ithome.com/1/041/281.htm",
+      "summary": "IT之家 12 月 14 日消息，古尔曼在最新一期彭博社“Power On”通讯中表示，苹果已在 当地时间 12 月 10 日发布的 HomeView 27.3 系统版本 中加入第三方 AI 应用支持，不过此次更新的实现方式有些特殊。 虽然苹果已宣布为 HomeView 带来第三方 AI 应用支持， 但这些应用并不会直接在 HomeView 上原生运行，而是通过网络以 CarPlay 界面形式提供服务 。 古尔曼还透露，苹果未来计划允许用户更换 HomeView 默认使用的核…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T07:35:38+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "苹果"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "cellular",
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 62,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "d0a24e10c4f0187b7426552fd7a757e752bbe5d87e7235c9bc4b5d9aeb72b383"
+    },
+    {
+      "id": "22e3be4807158e",
+      "title": "谷歌提升 Android Auto 最低系统要求，需安卓 11 起步",
+      "url": "https://www.ithome.com/1/041/271.htm",
+      "summary": "IT之家 12 月 14 日消息，谷歌现已提高了 Android Auto 对手机操作系统版本的最低要求，正式将门槛提升至 Android 11。部分用户在手机连接汽车后，已经收到系统通知， 提示 Android Auto 即将停止支持当前设备。这意味着仍在使用 Android 10 及更早版本系统的用户，将逐步失去这项车载互联功能 。 谷歌此次调整并非毫无征兆，去年 Android Auto 的最低系统要求就已经从更早版本提升至 Android 9，但此次进一步提高门槛仍会…",
+      "source": "IT之家",
+      "sourceWeight": 1.0,
+      "published": "2026-12-14T07:06:36+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "升级/OTA",
+      "score": 56,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "9d77653fb09437f64f95b9f8455d002bbe501dd08838c367405a9d01fc8a55bf"
+    },
+    {
+      "id": "e0b46f71f58036",
+      "title": "Android Auto's new redesign is available in a limited beta",
+      "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
+      "summary": "Back in May this year, Google showed a teaser for a major UI overhaul of Android Auto, dubbed by some Cielo (although we can't say for sure that name will officially stick). Well, eager users can technically now test the pretty new UX if th…",
+      "source": "GSMArena",
+      "sourceWeight": 1.0,
+      "published": "2026-12-13T06:02:02+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "测试/商用",
+      "score": 50,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "2c2570c57212b9b744aeb8a81da35817d8c14e4fe1219749d89a1fd9f4894902"
+    },
+    {
+      "id": "31ba63e6e45547",
+      "title": "Google opens Android Auto beta to everyone as redesign rolls out",
+      "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out",
+      "summary": "The open beta is available to all users who want to try Android Auto’s redesign, save for a couple of restrictions. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-12T21:30:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 40,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "76aaa0b64b4e87ca2d982314c6e17f8e5a10dfb9d1fd9a8c455d73958d0db9de"
+    },
+    {
+      "id": "f140fcab0bfdec",
+      "title": "Everything you need to know about the Android Auto redesign hitting beta users today",
+      "url": "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790",
+      "summary": "Google breaks down the Android Auto redesign hitting beta users today.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-12T04:47:27+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 37,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "22041ee1dbca6fde2ab80d6a3cc0444ac10d25fa2360239e23efaa108ad9fbc4"
+    },
+    {
+      "id": "73b13852d38f2f",
+      "title": "Auracast™ broadcast audio brings live commentary to the USA Pickleball National Championships",
+      "url": "https://www.bluetooth.com/blog/auracast-broadcast-audio-brings-live-commentary-to-the-usa-pickleball-national-championships",
+      "summary": "The USA Pickleball National Championships brought athletes from 46 states and 11 countries to the Barnes Tennis Center in San...",
+      "source": "Bluetooth SIG",
+      "sourceWeight": 1.5,
+      "published": "2026-12-12T04:19:36+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 32,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "d00ebe660c55cbbe9be03accc6ddcec24a070f4d41ca7ce724c104f241acc5b6"
+    },
+    {
+      "id": "42e0c03106a127",
+      "title": "Google says you need these updates to use Android Auto redesign, no widgets yet",
+      "url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets",
+      "summary": "After users started seeing the update go live this morning, Google has confirmed the Android Auto redesign is rolling out in beta, as well as details around what updates you’ll need and what’s up with widgets. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-12T02:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "升级/OTA",
+      "score": 49,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "5812f2c591396d331268d8e11785ada6e2e734ef74e152152298f76c6b71da12"
+    },
+    {
+      "id": "912abca0ca835f",
+      "title": "Google starts rolling out major Android Auto redesign [Gallery]",
+      "url": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery",
+      "summary": "Unexpectedly early, Google has started rolling out its major Android Auto redesign to drivers – just not to everyone. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-11T22:03:39+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 37,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "1e0e6b64b8e750c33f9f564f8628e13fc5c6430d89aad88be502de2cf25a2d96"
+    },
+    {
+      "id": "9ff6a2c7e58d8c",
+      "title": "Google begins rolling out redesigned Android Auto UI to beta users",
+      "url": "https://www.androidauthority.com/google-rolling-out-redesigned-android-auto-ui-beta-3745600",
+      "summary": "Reddit users running the latest Android Auto beta are spotting the refreshed interface with light and dark themes.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-11T20:07:18+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 40,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "a32342819dcbd76787528bd582fc5b587debce259e644e9c4e05ebfb577ec7e2"
+    },
+    {
+      "id": "c5ff352cb744d6",
+      "title": "Android Auto could replace Gemini’s live transcription with a waveform",
+      "url": "https://www.androidauthority.com/android-auto-gemini-waveform-redesign-3745474",
+      "summary": "You'll know Gemini is listening, but not exactly what it hears.",
+      "source": "Android Authority",
+      "sourceWeight": 0.9,
+      "published": "2026-12-11T14:42:10+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 40,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "8174b3d9d8c12309b8ecb33f690bcfdf29f37a5db56c71ec9c7465413e27af72"
+    },
+    {
+      "id": "234d33fc6553b7",
+      "title": "Android Auto update tests redesign for when you talk to Gemini, and you might not like it",
+      "url": "https://9to5google.com/2026/12/10/android-auto-gemini-redesign-test",
+      "summary": "Google is giving Android Auto a new look for when you’re talking to Gemini, with a new waveform popping up to show the assistant hears you. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-11T01:15:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "升级/OTA",
+      "score": 49,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "76527ce9b3d3415335ec019336d82c78553dd70803fb9c4e5c559c380ebfbd2e"
+    },
+    {
+      "id": "38a25692030f63",
+      "title": "中兴通讯牵头OpenAN知识图谱组，以多智能体协同推进高阶自智网络建设 2026-12-11",
+      "url": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261211C1.html",
+      "summary": "",
+      "source": "中兴通讯",
+      "sourceWeight": 1.0,
+      "published": "2026-12-11T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "中兴"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "cellular",
+        "sharing"
+      ],
+      "event": "",
+      "score": 38,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "媒体线索，建议复核",
+      "evidenceClass": "source-media",
+      "confidence": 58,
+      "contentHash": "351f5cac45f057a0f0ce6773216a8bb3d80189022feb5fad76de1a845cbeaad3"
+    },
+    {
+      "id": "56fb348c4d710c",
+      "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out",
+      "url": "https://9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26",
+      "summary": "With the latest Google Home release notes , there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-10T03:18:23+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "25ff454cbd1b40f231a88e9594039da1346196d8eb3ada7402e0c82747c3fb71"
+    },
+    {
+      "id": "b641c4f071f724",
+      "title": "Over the next 5 years, Auracast™ broadcast audio will continue to reshape the way we listen",
+      "url": "https://www.bluetooth.com/blog/over-the-next-5-years-auracast-broadcast-audio-will-continue-to-reshape-the-way-we-listen",
+      "summary": "In just a few years, Auracast™ broadcast audio has risen from an emerging Bluetooth® capability into an innovation recognized by...",
+      "source": "Bluetooth SIG",
+      "sourceWeight": 1.5,
+      "published": "2026-12-10T02:21:22+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 35,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "1eb00ccc0cef6450a4e566c7086c3777e44e483fff2567c48df2ac76439a9f8b"
+    },
+    {
+      "id": "ae984158fdaf35",
+      "title": "Samsung Advances AI RAN in Korea on the Road to 6G",
+      "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
+      "summary": "Samsung Electronics today announced progress in its AI RAN collaborations with KT and SK Telecom in Korea, moving from project kick-off to on-site network deployment and validation on the path to AI-native 6G. Following its recent selection…",
+      "source": "Samsung Newsroom",
+      "sourceWeight": 1.1,
+      "published": "2026-12-09T18:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "三星"
+      ],
+      "domains": [
+        "蜂窝 / 5G / 6G"
+      ],
+      "domainIds": [
+        "cellular"
+      ],
+      "event": "",
+      "score": 39,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "af378660f223044e0ebd2de593974e2231ace794e7281e65c46ba9fa5f429b6a"
+    },
+    {
+      "id": "263844384de487",
+      "title": "The future of Bluetooth® High Data Throughput",
+      "url": "https://www.bluetooth.com/blog/the-future-of-bluetooth-high-data-throughput",
+      "summary": "Bluetooth® High Data Throughput (HDT) has the potential to change what developers can build and what consumers expect from Bluetooth...",
+      "source": "Bluetooth SIG",
+      "sourceWeight": 1.5,
+      "published": "2026-12-09T04:25:51+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 32,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "99bdf59a4446f4630dee1876d458a70aea8d8adbdb1a6c7c3792fc5791495377"
+    },
+    {
+      "id": "569d13e4b083e3",
+      "title": "Android Auto widgets won’t work for many drivers, requires Android 17 or higher",
+      "url": "https://9to5google.com/2026/12/08/android-auto-widgets-wont-work-for-many-drivers-requires-android-17-or-higher",
+      "summary": "The upcoming Android Auto redesign is clearly right around the corner, but it comes with a huge asterisk. New findings suggest that Android Auto’s new widgets may require Android 17 or higher, ruling out support for many drivers. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-09T02:05:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 37,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "0257fca0add55500b8fdb0216fc7d71c112b5b19db85ca183eda7a9dce638bb1"
+    },
+    {
+      "id": "582eb16c2dbe5d",
+      "title": "AAWireless’ new Android Auto & CarPlay adapters are tiny, now available for $69.99",
+      "url": "https://9to5google.com/2026/12/08/aawireless-nexus-nano-android-auto-carplay-adapters",
+      "summary": "Announced in November, AAWireless’ new Nano and Nexus are now available as wireless adapters for Android Auto & CarPlay, and they’re both $69.99. more…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-08T22:05:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 42,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "274ec1d7332418835256691717613a7d434ed8e8082c4c4494ee5732a3a2f08a"
+    },
+    {
+      "id": "cd5650046702dc",
+      "title": "Industry experts weigh in on how Bluetooth® technology will help solve the wireless challenges of tomorrow",
+      "url": "https://www.bluetooth.com/blog/industry-experts-weigh-in-on-how-bluetooth-technology-will-help-solve-the-wireless-challenges-of-tomorrow",
+      "summary": "Wireless connectivity is entering a new phase. Devices are becoming smarter, AI is moving closer to the edge, and connected...",
+      "source": "Bluetooth SIG",
+      "sourceWeight": 1.5,
+      "published": "2026-12-08T04:12:59+08:00",
+      "observedAt": "2026-12-14T11:45:51.744755+08:00",
+      "dateUnknown": false,
+      "vendors": [],
+      "domains": [
+        "蓝牙 / BLE"
+      ],
+      "domainIds": [
+        "bluetooth"
+      ],
+      "event": "",
+      "score": 32,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "标准/认证来源",
+      "evidenceClass": "source-standard",
+      "confidence": 95,
+      "contentHash": "a072dcdfb44517ca71d6af44f2aa5ea6a4faba483b1457483027ff4e077a04fa"
+    },
+    {
+      "id": "0d3131d034fb1c",
+      "title": "Android Auto redesign nears release: supports up to six widgets, quick settings, more [Gallery]",
+      "url": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview",
+      "summary": "Google’s promised Android Auto redesign is nearly ready for release, with recent updates building out the remaining features behind the scenes, and also offering some context on features such as widgets, quick settings, and light theme. mor…",
+      "source": "9to5Google",
+      "sourceWeight": 0.9,
+      "published": "2026-12-07T23:20:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 49,
+      "insight": "",
+      "products": [
+        "车联/外围"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "79bfc55dc474c639a5f6fbda33bb800323014da84a915935a382b863d14e3153"
+    },
+    {
+      "id": "0655db55e84f50",
+      "title": "OPPO Reno17：跨品牌一碰互传与连接体验",
+      "url": "https://www.oppo.com/cn/smartphones/series-reno/reno17",
+      "summary": "既可与 iPhone 超快互传，还支持与更多安卓手机互传，秒速返图分享给 好友 31 。 1. 3D 冰透悬浮工艺 2.0 及立体猫猫效果，在 Reno17 系列奇遇喵配色上应用。 2. 星闪设计在 Reno17 系列奇遇喵配色上应用。 3. 星瞳镜组设计在 Reno17 系列奇遇喵配色上应用。 4. 壁纸自定义支持静态图片、实况照片、视频格式。 5. 屏幕尺寸数据源自 OPPO 实验室，因测试方法等不同，数据可能存在差异。 6. 高亮冰透玻璃在 Reno17 系列奇遇喵配色、Reno17 Pro 初雪白配色上应用。 7. Reno17 系列在正常使用状态下可防水、防尘。在受控实验室条件下测试，其效果在 ISO 20653:2023 标准下达到 IP69K 级别，在 GB/T 4208-2017（国内）标准下达到 IP69、IP68、IP66 级别。防水、防尘功能并非永久有效，防护性能可能会因日常使用损耗而下降。生活场景与实验环境存在差异，日常使用请勿在潮湿状态下为手机充电，请勿将手机浸入水中，或接触海水、氯化水等溶液或饮品。由于浸入液体而导致的损坏不在保修范围之内。 8. 超抗摔指晶盾玻璃相比普通玻璃，大幅提升抗摔能力。手机属于精密电子产品，跌落、碰撞仍有损坏风险，日常使用请注意避免跌落、碰撞。由于跌落、碰撞而导致的损坏不在保修范围之内。 9. 超清四主摄指四个摄像头都配备 5000 万像素及以上超清传感器，不同拍照模式的照片像素可能有差异。 10. 实况随心贴功能需联网并登录 OPPO 账号后使用。因软件版本、所处环境、网络环境、个人使用习惯等因素不同，效果可能不同。使用涂鸦功能时，不可使用自由图层。 11. 状态贴功能需首销 OTA 升级支持。使用饮品贴需开启流体云记录点餐信息，系统可自动识别周日起的当周数据，用户可选择此范围内的数据。音乐贴纸由 QQ 音乐提供技术支持，需提前下载应用；歌曲版权由 OPPO 提供。拼贴后的实况照片声音为用户选择的底图声，暂无音乐原声功能。 12. 主体跟随需视频段的主体有清晰纹理特征，避免运动过快、大幅出入画或翻转。识别与跟随效果，因不同场景与对象而异。使用涂鸦功能时，不可使用主体跟随。 13. 4K 长实况通过 4K 视频帧选导出，至高支持 6 秒视频段时长。视频超级防抖需手动开启。美图秀秀、Wink 超清实况编辑，需在软件商店中下载或更新到最新版本，实际效果及界面可能有差异。 14. 出圈实况拼图功能需联网并登录 OPPO 账号后使用，出圈素材需上传云端处理，需保证流畅网络。 15. OPPO Bubble 包装盒内自带磁吸环，将磁吸环贴在手机背面或手机壳上，OPPO Bubble 即可磁吸在手机背面。 16. 10 米为 OPPO 实验室理想环境下测试数据，数据仅供参考，有效距离可能因环境干扰而缩短。 17. AI 修图师功能需联网并登录 OPPO 账号后使用，需保证流畅网络。每个月的使用上限为 100 次。暂不支持实况照片编辑，如编辑实况照片，系统默认处理为封面帧静图。 18. 1000Hz 为芯片瞬时触控采样率，数据仅供参考，因测试环境、方法、软件版本等不同可能存在差异。 19. 冰晶散热片指 VC 均热板，VC 面积数据源自 OPPO 实验室，散热效果可能因使用环境、设备状况、软件版本、测试方法、个人使用习惯等因素不同而存在差异。 20. 电池典型容量为 8000mAh，额定容量为 7765mAh，续航因测试环境、使用习惯、软件版本等不同可能存在差异。截至 Reno17 系列发布时，8000mAh 为 Reno 最高电池容量。80W 指有线充电器至高输出功率。球形硅负极对应的发明专利号为：CN112786871B。充放电循环次数源自 OPPO 实验室，因使用手机习惯不同可能有所浮动，手机正常使用带来的电池容量保持率衰减，不在保修范围内。 21. 360° 天线指采用中框全包围天线布局，减少遮挡和干扰，增强信号收发效果，弱网、网络拥塞场景的表现可能因使用环境、设备状况、软件版本、测试方法、个人使用习惯等因素不同而存在差异。 22. 屏幕刷新率、分辨率、亮度数据源自 OPPO 实验室，因测试环境、方法、软件版本等不同可能存在差异。 23. 建议通过游戏助手开启电竞模式，获得更流畅的游戏体",
+      "source": "OPPO Reno17 官方产品页",
+      "sourceWeight": 1.5,
+      "published": "2026-12-07T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "OPPO",
+        "苹果"
+      ],
+      "domains": [
+        "星闪 / NearLink",
+        "蜂窝 / 5G / 6G",
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "nearlink",
+        "cellular",
+        "sharing"
+      ],
+      "event": "发布/首发",
+      "score": 72,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "352b50a99f82bad3f569908622e50958f3a99ea12cb6131cb8b254b6b9d29d8b"
+    },
+    {
+      "id": "563fb5a31ec006",
+      "title": "December Android Drop: Share moments with tap to share, video maker, and more",
+      "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026",
+      "summary": "Animated video showcasing 3 new Android features and showing demos of how they work. The new features are tap to share with Quick Share, Google Photos video maker, and 3D emoji.",
+      "source": "Android 官方动态",
+      "sourceWeight": 1.3,
+      "published": "2026-12-02T03:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 36,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "aed688b6bede6e1a636ea3ca7b560dacce93e21c3414d6df9028090b8203ab78"
+    },
+    {
+      "id": "7907745b353587",
+      "title": "Android Tap to Share：扩展至 Xiaomi / OPPO 等手机",
+      "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026",
+      "summary": "Manage your Family Group at a glance from one dedicated space in Android Settings. Check real-time locations, view shared subscriptions and Google One storage, and jump directly to shared services like YouTube, Calendar, and Password Manager. You’ll also receive helpful suggestions to discover new features your family can use. Family Hub is starting to roll out today, and is available globally. View shared subscriptions, Google One storage, and real-time locations at a glance.",
+      "source": "Android Tap to Share 官方公告",
+      "sourceWeight": 1.5,
+      "published": "2026-12-01T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "小米",
+        "OPPO",
+        "谷歌"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 44,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "40815e00ff9ce8d2d5f0bc39d79eebe7250eeb9191dfb52974a896b9afa76484"
+    },
+    {
+      "id": "4379ef68e06d3b",
+      "title": "Xiaomi 18 Pro：HyperConnect 跨设备连接与分享",
+      "url": "https://www.mi.com/global/discover/article?id=6433",
+      "summary": "",
+      "source": "Xiaomi 18 Pro 官方发布",
+      "sourceWeight": 1.45,
+      "published": "2026-11-17T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "小米"
+      ],
+      "domains": [
+        "通信共享 / 多设备协同"
+      ],
+      "domainIds": [
+        "sharing"
+      ],
+      "event": "",
+      "score": 39,
+      "insight": "",
+      "products": [
+        "手机"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "d637ff2db73b7a95db8345686bc2ba5e9f7fd64e7b394da52cded308b1f20644"
+    },
+    {
+      "id": "cf3ba5e06fe6a5",
+      "title": "Samsung Galaxy Tab S12：5G / Wi-Fi 7 / Bluetooth 6",
+      "url": "https://news.samsung.com/za/samsung-introduces-galaxy-tab-s12-series-samsungs-ultimate-productivity-powerhouse-built-for-growth",
+      "summary": "Typical value tested under third-party lab conditions. Typical value is estimated average value considering the deviation in battery capacity among battery samples tested under IEC61960 standard. Rated (minimum) capacity is 11374 mAh. Based on Samsung internal lab test conditions with pre-release version of given model connected to earphone via Bluetooth under default settings over LTE. Estimated against battery capacity and measured current over battery power consumption during video playback (video file resolution 720 p, saved on device), respectively. Actual video playback times vary by network connection, settings, file format, screen brightness, battery condition & other factors. ↩︎ Typical value tested under third-party lab conditions. Typical value is estimated average value considering the deviation in battery capacity among battery samples tested under IEC61960 standard. Rated (minimum) capacity is 10392 mAh. Based on Samsung internal lab test conditions with pre-release version of given model connected to earphone via Bluetooth under default settings over LTE. Estimated against battery capacity and measured current over battery power consumption during video playback (video file resolution 720 p, saved on device), respectively. Actual video playback times vary by network connection, settings, file format, screen brightness, battery condition & other factors. ↩︎",
+      "source": "Samsung Galaxy Tab S12 官方发布",
+      "sourceWeight": 1.45,
+      "published": "2026-11-06T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "三星"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "蜂窝 / 5G / 6G",
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "cellular",
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 69,
+      "insight": "",
+      "products": [
+        "平板"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "5f8f6dcf77b26ede1474921b52c745e404adac978e38e7edee71f8324b0d31d1"
+    },
+    {
+      "id": "bda9ac5b1173d6",
+      "title": "OPPO Find N6：通信共享 / NFC 一碰互传 / 多设备互联",
+      "url": "https://www.oppo.com/cn/smartphones/series-find-n/find-n6",
+      "summary": "Skip to main content 我们会使用Cookie和类似相关技术来使本网站正常操作运行，并分析流量及优化您的浏览体验。继续浏览该网站，即表示您同意使用此类cookie。 阅读更多 . OPPO 产品 手机 平板 耳机 穿戴 配件 手机产品对比 查看更多产品 一加产品 手机 平板 耳机 穿戴 配件 查看更多产品 真我产品 手机 耳机 查看更多产品 关于 OPPO 品牌故事 OPPO 2026 影像大赛 OPPO AI OPPO Design 活动 ColorOS ColorOS 官方网站 升级适配计划 使用技巧 官方商城 服务 企业业务 OPPO 产品 手机 平板 耳机 穿戴 配件 手机产品对比 查看更多产品 一加产品 手机 平板 耳机 穿戴 配件 查看更多产品 真我产品 手机 耳机 查看更多产品 关于 OPPO 品牌故事 OPPO 2026 影像大赛 OPPO AI OPPO Design 活动 ColorOS ColorOS 官方网站 升级适配计划 使用技巧 官方商城 服务 企业业务 下载 OPPO 商城 App 加载中... OPPO Find N6 哈苏联合研发 无感折痕 久用平整 潮汐引擎 × 第五代 骁龙 8 至尊版 新芯片 强算力 哈苏 2 亿超清四摄 超清晰 超还原 超哈苏 无感折痕 久用平整 久用平 超沉浸 超轻薄机身 超绝手感 爱不释手 全景自由窗 多窗自由 事事顺手 OPPO AI 手写笔 一圈一点 心想事成 无感折痕 久用平整 久用平 超沉浸 超轻薄机身 超绝手感 爱不释手 哈苏 2 亿超清四摄 超清晰 超还原 超哈苏 OPPO AI 手写笔 一圈一点 心想事成 潮汐引擎 × 第五代 骁龙 8 至尊版 新芯片 强算力 全景自由窗 多窗自由 事事顺手 *手写笔及其配套手机壳需要单独购买。 潮汐引擎 × 第五代骁龙 8 至尊版 新芯片 强算力 哈苏 2 亿超清四摄 超清晰 超还原 超哈苏 OPPO Find N6 哈苏联合研发 无感折痕 久用平整 无感折痕 久用平整 久用平 超沉浸 超轻薄机身 超绝手感 爱不释手 全景自由窗 多窗自由 事事顺手 OPPO AI 手写笔 一圈一点 心想事成 *手写笔及其配套手机壳需要单独购买。 钛薄了 8.93mm 超纤薄¹ 轻松携带 随心自在 超薄超轻机身，带来媲美直板手机的 超绝手感 。一上手，就 爱不释手 。 8.93 mm 超薄机身¹ 8.93 8.93 mm 8.93mm 超纤薄¹ 轻松携带 随心自在 超薄超轻机身，带来媲美直板手机的 超绝手感 。一上手，就 爱不释手 。 8.93 mm 超薄机身¹ 钛薄了 时尚配色 百搭选择 为铰链提供超强钛合金防护边框。 以镀金工艺点缀金橙配色。 手感温润一体，设计精致典雅， 配色时尚百搭。 时尚配色 百搭选择 为铰链提供超强钛合金防护边框。 以镀金工艺点缀金橙配色。 手感温润一体，设计精致典雅， 配色时尚百搭。 *仅金橙版本铰链外中框拥有镀金工艺。 金橙 原钛 深黑 天穹架构 可靠有加成 防摔防水更防寒 超强防水 -20℃ 防寒 3 IP59 & IP58 & IP56 超强防水 3 ，无惧漂流、淋雨、 落水、泡水多种场景。-20℃ 极寒 3 ，依旧自在折 叠，超耐用。 晶盾超瓷晶玻璃 抗冲击性能提升至 120% 2 ， 坚固耐用。 超强防水 -20℃ 防寒 3 IP59 & IP58 & IP56 超强防水 3 ，无惧漂流、淋雨、 落水、泡水多种场景。-20℃ 极寒 3 ，依旧自在折 叠，超耐用。 极窄边直屏 1.4mm 极窄边直屏登陆折叠旗舰 4 ， 视频、拍照、游戏都拥有超沉浸观感。 钛平了 钛平了 无感折痕 久用平整 无感折痕 久用平整 OPPO Find N6 通过新一代德国莱茵 TÜV 无感折痕认证 5 ， 经历 60 万次折叠依然平整 5 ，无论阅读、游戏、视频、会议， 都能带来前所未有的沉浸体验。 天穹记忆玻璃 自修复 超平整 6 全新天穹记忆玻璃，在化学强化技术加持下 形成超坚韧强化层， 屏幕 更坚固、更柔韧、更平整 。 338% 抗弯曲形变 提升至 6 148% 化学强化层 增厚至 6 新一代钛合金天穹铰链 7 久用平整 坚固可靠 新一代钛合金天穹铰链 7 久用平整 坚固可靠 结合芯片级扫描检测技术与 ",
+      "source": "OPPO Find N6 官方产品页",
+      "sourceWeight": 1.5,
+      "published": "2026-11-05T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "OPPO",
+        "一加",
+        "realme",
+        "高通"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "通信共享 / 多设备协同",
+        "NFC / 近场"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "sharing",
+        "nfc"
+      ],
+      "event": "认证/入网",
+      "score": 72,
+      "insight": "",
+      "products": [
+        "手机",
+        "平板"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "61aa11c3dd4cef69f0a5ef5f8f83791fa00e08a852fd9036d9d39316c088c147"
+    },
+    {
+      "id": "6ed33cccf3fe18",
+      "title": "“潮趣影像轻旗舰”荣耀700系列发布：全系大换代 首销国补价2899元起 2026年11月23日，荣耀在武汉举办新品发布会，正式发布荣耀700系列，定位 “潮趣影像轻旗舰”。",
+      "url": "https://www.honor.com/cn/news/honor-700-launch",
+      "summary": "",
+      "source": "荣耀新闻",
+      "sourceWeight": 1.2,
+      "published": "2026-11-02T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "荣耀"
+      ],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "7f537e8e07404cd03cf3a592268b84142056114c971ef328359f9f0c1d5564fa"
+    },
+    {
+      "id": "9cf220398738a6",
+      "title": "荣耀李健：荣耀700定位“潮趣影像轻旗舰”，开启数字系列全新一代 11月23日，荣耀发布荣耀700系列并正式提出数字系列全新Slogan——“热爱自有光”。",
+      "url": "https://www.honor.com/cn/news/honor-700-series-slogan",
+      "summary": "",
+      "source": "荣耀新闻",
+      "sourceWeight": 1.2,
+      "published": "2026-11-02T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "荣耀"
+      ],
+      "domains": [
+        "LBS / 定位 / UWB"
+      ],
+      "domainIds": [
+        "lbs"
+      ],
+      "event": "发布/首发",
+      "score": 52,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "5b41c7a535e532a226cb10e7149d99e386335d1383b28790e13ef0412736ca12"
+    },
+    {
+      "id": "0a2209edafcb53",
+      "title": "Apple MacBook Pro：Wi-Fi 7 / Bluetooth 6 / N1 无线芯片",
+      "url": "https://www.apple.com/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display",
+      "summary": "Advanced Pro Connectivity Customers can pre-order the new MacBook Pro with PROLED XDR Display starting today, October 28, on apple.com/store and in the Apple Store app in 30 countries and regions, including the U.S. It will begin arriving to customers, and in Apple Store locations and Apple Authorized Resellers, starting Friday, November 6. Text of this article October 28, 2026 PRESS RELEASE Apple unveils groundbreaking MacBook Pro with PROLED XDR Display and Touch for the first time on Mac The world’s best pro laptop now features an industry-leading tandem OLED display, an intuitive Touch experience, blazing-fast M5 Pro and M5 Max performance and AI capabilities, and up to 24 hours of battery life, all in a thinner, lighter design CUPERTINO, CALIFORNIA Apple today introduced the all-new MacBook Pro with PROLED XDR Display , featuring breakthrough tandem OLED technology that delivers game-changing front-of-screen performance. Available in 14- and 16-inch models, MacBook Pro with PROLED XDR Display offers a visual experience unlike any other, transforming pro workflows with up to 2000 nits peak HDR and SDR brightness, an industry-leading 10,000,000:1 contrast ratio for exceptional detail, a 120Hz variable refresh rate, and a wider color gamut covering both P3 and Adobe RGB for brilliant colors. The new MacBook Pro also introduces intuitive Touch capabilities on the Mac for the first time, opening up a whole new dimension for pros to interact with their content, from manipulating 3D models to playing musical instruments onscreen. The Dynamic Island now comes to Mac, serving as the home for Spotlight, 1 Live Activities, and Siri AI. 2 And with up to 24 hours of battery life in thinner and much lighter 3- and 4-pound designs, MacBook Pro is more portable than ever, empoweri",
+      "source": "Apple MacBook Pro PROLED 官方发布",
+      "sourceWeight": 1.5,
+      "published": "2026-10-28T00:00:00+08:00",
+      "observedAt": "2026-12-15T20:48:46.458954+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "苹果"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 64,
+      "insight": "",
+      "products": [
+        "笔记本"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "1cce94c4b5d798a03bc8c016040044fc300acc7660102d80b4870a27076d3503"
+    },
+    {
+      "id": "0979f5983aeba2",
+      "title": "Apple MacBook Pro M6：Wi-Fi 7 与 Bluetooth 6",
+      "url": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6",
+      "summary": "Phenomenal battery life : In addition to the huge leap in performance, battery life gets up to 14 additional hours for Intel-based upgraders and up to four more hours for users coming from M1, delivering up to 24 hours overall, so users can get more done on a single charge. Users coming from Intel-based and M1 systems will also get 16GB of starting unified memory, an additional Thunderbolt port, and the space black finish with an anodization seal for fewer fingerprints. Powerful connectivity : Now with Wi-Fi 7 and Bluetooth 6, the 14-inch MacBook Pro delivers fast wireless performance and low latency, along with support for up to two external displays. Its versatile array of ports — including the HDMI, MagSafe 3, and three Thunderbolt 4 ports; an SDXC card slot; and a headphone jack — makes it easy to connect high-speed peripherals, transfer photos, or expand a workspace. Customers can pre-order the new 14-inch MacBook Pro with M6 starting tomorrow, October 28, on apple.com/store and in the Apple Store app in 35 countries and regions, including the U.S. It will begin arriving to customers, and in Apple Store locations and Apple Authorized Resellers, starting Friday, November 6. Text of this article October 27, 2026 PRESS RELEASE Apple introduces :br(s):the new 14‑inch :br(s):MacBook Pro with M6 Supercharged by M6, the 14-inch MacBook Pro features incredible performance and next-level AI capabilities, enhanced connectivity, and up to 24 hours of battery life, delivering even more value CUPERTINO, CALIFORNIA Apple today announced the new 14-inch MacBook Pro with M6 , delivering even more performance, powerful on-device AI capabilities, and faster connectivity for college students, business users, creators, and more. M6 features an advanced 12-core CPU with the world’s fas",
+      "source": "Apple MacBook Pro M6 官方发布",
+      "sourceWeight": 1.5,
+      "published": "2026-10-27T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "苹果",
+        "英特尔"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 69,
+      "insight": "",
+      "products": [
+        "笔记本"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "8e650f20c424b6d8d83e369c5adba6ca03bfbaf699fb27b56ee2016cc18058d7"
+    },
+    {
+      "id": "75e1b7a434e128",
+      "title": "Apple iMac M6：Wi-Fi 7 与 Bluetooth 6",
+      "url": "https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6",
+      "summary": "Best-in-Class Connectivity and Faster Storage Customers can pre-order the new iMac with M6 starting tomorrow, October 28, on apple.com/store and in the Apple Store app in 35 countries and regions, including the U.S. It will begin arriving to customers, and in Apple Store locations and Apple Authorized Resellers, starting Friday, November 6. Text of this article October 27, 2026 PRESS RELEASE Apple unveils new :br(s):iMac with M6, :br(s):delivering a major :br(s):boost in performance and AI capabilities With blazing-fast performance, enhanced connectivity, Siri AI, and macOS 27, all in a stunning design in seven vibrant colors, the world’s best all-in-one gets even better CUPERTINO, CALIFORNIA Apple today announced the new iMac featuring the superfast M6, delivering even more performance and powerful AI capabilities in its strikingly thin all-in-one design. From families and aspiring creators to small businesses, users will experience the speed and power of M6 in everything they do. Featuring a faster CPU and GPU with Neural Accelerators in each core, it blazes through everyday apps and multitasking while delivering powerful performance for creative workflows like photo and video editing. For Intel-based upgraders, the leap is even greater, with up to 18x faster performance than the most popular Intel-based iMac. 1 And together with the Dual 16-core Neural Engine, the new iMac delivers up to 5x faster on-device AI performance than M4. 1 Whether users are taking advantage of Siri AI and Apple Intelligence features across apps and macOS, running local AI models, or vibe coding, iMac is a powerful platform for AI while preserving user privacy. 2 Connectivity gets even better with Wi-Fi 7 and Bluetooth 6, along with available 2.5 Gigabit Ethernet and storage that is up to 2x",
+      "source": "Apple iMac M6 官方发布",
+      "sourceWeight": 1.5,
+      "published": "2026-10-27T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "苹果",
+        "英特尔"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 69,
+      "insight": "",
+      "products": [
+        "生态/平台"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "c665b88c63121dac9e6c5b3bdeedddb5539094d5b41c7c74b5e5a12ca978b1d3"
+    },
+    {
+      "id": "2e0b1e3e1848a6",
+      "title": "Apple iPad mini：Wi-Fi 7 / Bluetooth 6 / Thread / C2 蜂窝",
+      "url": "https://www.apple.com/newsroom/2026/10/apple-gives-ipad-mini-its-biggest-update-ever",
+      "summary": "Customers can pre-order iPad mini with A20 Pro starting Wednesday, October 28, at apple.com and in the Apple Store app in 36 countries and regions, including the U.S. It will begin arriving to customers, and will be in Apple Store locations and Apple Authorized Resellers, starting Friday, November 6. iPad mini will be available in midnight and starlight with 128GB, 256GB, and 512GB configurations. iPad mini starts at $699 (U.S.) or $58.25 (U.S.) per month for 12 months for the Wi-Fi model, and $849 (U.S.) or $70.75 (U.S.) per month for 12 months for the Wi-Fi + Cellular model. 11 Apple Upgrade leasing prices for the iPad mini start at $14.99 (U.S.) per month for a 36-month lease for the Wi-Fi model, and $18.21 (U.S.) per month for a 36-month lease for the Wi-Fi + Cellular model. 12 Apple offers great ways to save on the latest iPad. Customers can trade in their current iPad and get credit toward a new one by visiting the Apple Store online, the Apple Store app, or an Apple Store location. To see what their device is worth, and for terms and conditions, customers can visit apple.com/shop/trade-in . 13 Customers in the U.S. can also pay for their Wi-Fi + Cellular iPad mini over time when they choose to finance with a carrier. Text of this article October 26, 2026 PRESS RELEASE Apple gives iPad mini its biggest update ever Featuring a stunning OLED display in an even thinner and lighter design, a huge leap in performance, faster wireless connectivity, and water and dust resistance CUPERTINO, CALIFORNIA Apple today unveiled the all-new iPad mini , featuring a stunning OLED display in an even thinner and lighter design, a huge leap in performance with A20 Pro, and water and dust resistance. 1 The larger 8.5-inch OLED display, also available with a nano-texture option, delive",
+      "source": "Apple iPad mini 官方发布",
+      "sourceWeight": 1.5,
+      "published": "2026-10-26T00:00:00+08:00",
+      "observedAt": "2026-12-15T11:52:30.181357+08:00",
+      "dateUnknown": false,
+      "vendors": [
+        "苹果"
+      ],
+      "domains": [
+        "蓝牙 / BLE",
+        "蜂窝 / 5G / 6G",
+        "Wi-Fi / WLAN"
+      ],
+      "domainIds": [
+        "bluetooth",
+        "cellular",
+        "wifi"
+      ],
+      "event": "发布/首发",
+      "score": 67,
+      "insight": "",
+      "products": [
+        "平板"
+      ],
+      "evidence": "厂商/平台一手来源",
+      "evidenceClass": "source-official",
+      "confidence": 90,
+      "contentHash": "c1414cd22c4d14cbe25a0bc2e15ad021bda1e383f4b2359c0ab96fe303a9b9e5"
+    }
+  ]
+}
